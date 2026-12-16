@@ -1,0 +1,25 @@
+{
+  "name": "sdpms-geoportal",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SDPMS Integrated GIS & Departmental Dashboard - Planning & Development Department, Government of Sindh",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "generate:data": "node scripts/generate-demo-data.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.92.0",
+    "maplibre-gl": "^5.24.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.4"
+  },
+  "devDependencies": {
+    "@turf/turf": "^7.5.1",
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^6.4.6"
+  }
+}

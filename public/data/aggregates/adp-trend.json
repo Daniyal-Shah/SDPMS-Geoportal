@@ -1,0 +1,46 @@
+[
+ {
+  "year": "2020-21",
+  "allocation": 144.9,
+  "releases": 121.7,
+  "expenditure": 113
+ },
+ {
+  "year": "2021-22",
+  "allocation": 161.6,
+  "releases": 142.2,
+  "expenditure": 132.5
+ },
+ {
+  "year": "2022-23",
+  "allocation": 186.7,
+  "releases": 140,
+  "expenditure": 128.8
+ },
+ {
+  "year": "2023-24",
+  "allocation": 200.6,
+  "releases": 160.5,
+  "expenditure": 148.4
+ },
+ {
+  "year": "2024-25",
+  "allocation": 234,
+  "releases": 203.6,
+  "expenditure": 189.6
+ },
+ {
+  "year": "2025-26",
+  "allocation": 259.1,
+  "releases": 235.8,
+  "expenditure": 220.2
+ },
+ {
+  "year": "2026-27",
+  "allocation": 278.6,
+  "releases": 131,
+  "expenditure": 93.8,
+  "partial": true,
+  "asOf": "2026-12-15"
+ }
+]
