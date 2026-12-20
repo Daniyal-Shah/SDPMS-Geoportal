@@ -124,7 +124,7 @@ export default function IntegrationPage({ data, openDept }) {
                       <td className="muted" style={{ fontSize: 12.5 }}>{d.datasets}</td>
                       <td><div style={{ display: "flex", gap: 4, flexWrap: "wrap" }}>{d.nature.map((n) => <span key={n} className="chip" title={NATURE[n].label}><Icon name={NATURE[n].icon} size={11} />{NATURE[n].short}</span>)}</div></td>
                       <td><span className="status"><span className="dot" style={{ background: PHASE[d.phase].color }} />{PHASE[d.phase].label}</span></td>
-                      <td>{d.status === "Demo layers live" ? <span className="chip" style={{ background: "color-mix(in srgb, var(--good) 16%, transparent)", color: "var(--good-ink)" }}>{d.status}</span> : <span className="chip">{d.status}</span>}</td>
+                      <td>{d.status === "Real data integrated" ? <span className="chip chip-real">{d.status}</span> : d.status === "Demo layers live" ? <span className="chip" style={{ background: "color-mix(in srgb, var(--good) 16%, transparent)", color: "var(--good-ink)" }}>{d.status}</span> : <span className="chip">{d.status}</span>}</td>
                       <td><a href={d.url} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()} title="Department website"><ExternalLink size={13} /></a></td>
                     </tr>
                   );

@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "generate:data": "node scripts/generate-demo-data.mjs"
+    "generate:data": "node scripts/generate-demo-data.mjs",
+    "import:irrigation": "python3 scripts/import_irrigation_kmz.py \"data-sources/irrigation/Irrigation Land.kmz\""
   },
   "dependencies": {
     "lucide-react": "^1.92.0",

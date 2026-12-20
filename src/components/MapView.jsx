@@ -3,7 +3,7 @@ import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { renderToStaticMarkup } from "react-dom/server";
 import * as Icons from "lucide-react";
-import { LAYER_BY_ID, SCHEME_STATUS_COLOR, ROAD_CONDITION_COLOR } from "../config/catalog";
+import { LAYER_BY_ID, SCHEME_STATUS_COLOR, ROAD_CONDITION_COLOR, CANAL_CLASS_COLOR } from "../config/catalog";
 import { DISTRICTS, SINDH_BOUNDS, DISTRICT_BY_ID } from "../data/districts";
 import { circlePolygon, bboxOf, anchorOf } from "../lib/geo";
 
@@ -25,7 +25,7 @@ const THEME = {
 };
 
 const LINE_W = {
-  "ws-highways": [5, 1.6, 10, 4.2, 14, 9], "ws-roads": [5, 0.6, 10, 2, 14, 5], "irr-canals": [5, 1.1, 10, 3, 14, 6], "irr-drains": [5, 1, 10, 2.6, 14, 5],
+  "ws-highways": [5, 1.6, 10, 4.2, 14, 9], "ws-roads": [5, 0.6, 10, 2, 14, 5], "irr-canals": [5, 1.4, 10, 3.2, 14, 6], "irr-channels": [5, 0.9, 10, 2.4, 14, 4.5], "irr-drains": [5, 0.7, 10, 2, 14, 4],
   "irr-bunds": [5, 0.8, 10, 2.2, 14, 4], "wl-dolphin": [5, 4, 10, 11, 14, 18], "tr-bus-routes": [7, 1.2, 12, 4, 15, 7], "smta-corridors": [7, 1.8, 12, 5, 15, 9],
 };
 const EMPTY = { type: "FeatureCollection", features: [] };
@@ -193,10 +193,11 @@ export default function MapView({ data, active, basemap, theme, focusDistrict, s
       map.addSource(`src-${id}`, { type: "geojson", data: data.layers[id] });
       const T = THEME[theme] || THEME.light;
       if (L.geom === "point") {
+        const statusColors = L.statusColors || SCHEME_STATUS_COLOR;
         if (L.styleBy === "status") {
-          for (const [s, c] of Object.entries(SCHEME_STATUS_COLOR)) map.addImage(`ic-${id}-${s}`, await makeIcon(c, L.icon), { pixelRatio: 2 });
+          for (const [s, c] of Object.entries(statusColors)) map.addImage(`ic-${id}-${s}`, await makeIcon(c, L.icon), { pixelRatio: 2 });
         } else map.addImage(`ic-${id}`, await makeIcon(L.color, L.icon), { pixelRatio: 2 });
-        const color = L.styleBy === "status" ? ["match", ["get", "status"], ...Object.entries(SCHEME_STATUS_COLOR).flat(), L.color] : ["coalesce", ["get", "lineColor"], L.color];
+        const color = L.styleBy === "status" ? ["match", ["get", "status"], ...Object.entries(statusColors).flat(), L.color] : ["coalesce", ["get", "lineColor"], L.color];
         map.addLayer({ id: `${id}__c`, type: "circle", source: `src-${id}`, maxzoom: 8.6, layout: { visibility: "none" }, paint: {
           "circle-color": color, "circle-radius": ["interpolate", ["linear"], ["zoom"], 5, 2.3, 7, 3.4, 8.6, 4.6], "circle-stroke-color": "#ffffff", "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 5, 0.5, 8, 1],
         } }, "z-point");
@@ -209,17 +210,18 @@ export default function MapView({ data, active, basemap, theme, focusDistrict, s
         }, paint: { "text-color": T.text, "text-halo-color": T.halo, "text-halo-width": 1.4 } }, "z-point");
       } else if (L.geom === "line") {
         const w = LINE_W[id] || [5, 1, 10, 2.5, 14, 5];
-        const isRiver = ["==", ["get", "type"], "River"];
-        const width = ["interpolate", ["linear"], ["zoom"], ...w.flatMap((v, i) => (i % 2 === 0 ? [v] : [id === "irr-canals" ? ["case", isRiver, v * 2.2, v] : v]))];
+        // Canals: width scales with the channel class (main canal widest, wah narrowest).
+        const cls = (v) => ["match", ["get", "canalClass"], "Main Canal", v * 1.6, "Branch Canal", v * 1.15, "Distributary", v * 0.8, "Minor", v * 0.6, "Wah", v * 0.65, v * 0.55];
+        const width = ["interpolate", ["linear"], ["zoom"], ...w.flatMap((v, i) => (i % 2 === 0 ? [v] : [L.styleBy === "canalClass" ? cls(v) : v]))];
         let color = L.color;
         if (L.styleBy === "condition") color = ["match", ["get", "condition"], ...Object.entries(ROAD_CONDITION_COLOR).flat(), L.color];
         if (L.styleBy === "lineColor") color = ["coalesce", ["get", "lineColor"], L.color];
-        if (id === "irr-canals") color = ["case", isRiver, "#3b8fe0", L.color];
+        if (L.styleBy === "canalClass") color = ["match", ["get", "canalClass"], ...Object.entries(CANAL_CLASS_COLOR).flat(), L.color];
         const op = id === "wl-dolphin" ? 0.45 : 0.92;
         map.addLayer({ id: `${id}__l`, type: "line", source: `src-${id}`, filter: ["!", IS_DASHED], layout: { visibility: "none", "line-cap": "round", "line-join": "round" }, paint: { "line-color": color, "line-width": width, "line-opacity": op } }, "z-line");
         map.addLayer({ id: `${id}__d`, type: "line", source: `src-${id}`, filter: IS_DASHED, layout: { visibility: "none", "line-join": "round" }, paint: { "line-color": color, "line-width": width, "line-opacity": op, "line-dasharray": [2, 1.4] } }, "z-line");
       } else {
-        map.addLayer({ id: `${id}__f`, type: "fill", source: `src-${id}`, layout: { visibility: "none" }, paint: { "fill-color": L.color, "fill-opacity": id === "wl-protected" ? 0.2 : 0.34 } }, "z-poly");
+        map.addLayer({ id: `${id}__f`, type: "fill", source: `src-${id}`, layout: { visibility: "none" }, paint: { "fill-color": L.color, "fill-opacity": id === "wl-protected" ? 0.2 : id === "irr-command" ? 0.22 : id === "irr-lakes" ? 0.5 : 0.34 } }, "z-poly");
         map.addLayer({ id: `${id}__o`, type: "line", source: `src-${id}`, layout: { visibility: "none" }, paint: { "line-color": L.color, "line-width": 1.3, "line-opacity": 0.95 } }, "z-poly");
       }
     })().catch((err) => {

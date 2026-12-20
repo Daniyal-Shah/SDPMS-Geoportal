@@ -1,0 +1,28 @@
+{
+ "placemarksInFile": 15207,
+ "featuresKept": 8774,
+ "duplicatesRemoved": 2493,
+ "excluded": 3939,
+ "coordinatesSwappedFixed": 0,
+ "outsideSindhDropped": 1,
+ "withoutDistrict": 30,
+ "layers": {
+  "irr-barrages": 3,
+  "irr-bunds": 126,
+  "irr-canals": 244,
+  "irr-channels": 1613,
+  "irr-command": 69,
+  "irr-dams": 207,
+  "irr-drains": 955,
+  "irr-lakes": 17,
+  "irr-pumping": 209,
+  "irr-regulators": 1083,
+  "irr-tubewells": 4248
+ },
+ "tubewellStatus": {
+  "Unknown": 1829,
+  "Non-operational": 1360,
+  "Operational": 1059
+ },
+ "schemeRelinks": {}
+}

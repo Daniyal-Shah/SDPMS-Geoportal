@@ -81,7 +81,7 @@ export default function App() {
         </div>
         <div className="spacer" />
         <div className="meta">
-          <span className="pill-demo" title="All figures are synthetic demonstration data">DEMO DATA · NOT OFFICIAL</span>
+          <span className="pill-demo" title="Irrigation layers are real Irrigation Department data; all other figures are synthetic demonstration data">DEMO DATA · IRRIGATION IS REAL</span>
           <span className="asof">Data as of 15 Dec 2026</span>
           <button className="icon-btn" onClick={() => setTheme(theme === "dark" ? "light" : "dark")} title="Toggle dark mode" aria-label="Toggle dark mode">{theme === "dark" ? <SunMedium size={16} /> : <Moon size={16} />}</button>
           <button className="icon-btn" onClick={toggleFs} title="Presentation (full screen)" aria-label="Toggle full screen">{fs ? <Minimize2 size={16} /> : <Maximize2 size={16} />}</button>

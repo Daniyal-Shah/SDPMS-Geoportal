@@ -26,6 +26,14 @@ export const SCHEME_STATUS_COLOR = {
   Delayed: "#d03b3b",
   New: "#6250d6",
 };
+export const CANAL_CLASS_COLOR = {
+  "Main Canal": "#0b4a85",
+  "Branch Canal": "#1d6fb8",
+  Distributary: "#3b8fe0",
+  Minor: "#63a6ee",
+  Wah: "#4f9be8",
+  Channel: "#8fbff3",
+};
 export const ROAD_CONDITION_COLOR = {
   Good: "#0ca30c",
   Fair: "#eda100",
@@ -233,13 +241,21 @@ export const DEPARTMENTS = [
     color: "#0369a1",
     icon: "Waves",
     website: "https://irrigation.sindh.gov.pk/",
-    description: "Indus river system, barrages, main canals, drains, flood bunds and small dams.",
+    real: true,
+    source: "Irrigation Department GIS file (Irrigation Land.kmz), imported 20 Dec 2026",
+    description: "Real data from the Irrigation Department's GIS file: canals and channels, canal command areas, drains, flood bunds, regulators and structures, small dams, SCARP tubewells, drainage pumping stations and lakes.",
     layers: [
-      L("irr-canals", "River Indus & Main Canals", "line", "Waves"),
-      L("irr-drains", "Surface Drains (LBOD/RBOD)", "line", "Droplet"),
-      L("irr-bunds", "Flood Protection Bunds", "line", "Fence"),
-      L("irr-barrages", "Barrages & Regulators", "point", "Dam"),
-      L("irr-dams", "Small & Delay-Action Dams", "point", "Mountain"),
+      L("irr-canals", "Main & Branch Canals", "line", "Waves", { styleBy: "canalClass" }),
+      L("irr-channels", "Distributaries, Minors & Wahs", "line", "GitBranch", { styleBy: "canalClass" }),
+      L("irr-command", "Canal Command Areas (Deh)", "polygon", "LandPlot", { color: "#0ea5e9" }),
+      L("irr-drains", "Drains (LBOD, RBOD, SCARP)", "line", "Droplet", { color: "#92622f" }),
+      L("irr-bunds", "Flood Protection Bunds", "line", "Fence", { color: "#57534e" }),
+      L("irr-barrages", "Barrages", "point", "Dam"),
+      L("irr-regulators", "Regulators & Structures", "point", "SlidersHorizontal", { color: "#1d6fb8" }),
+      L("irr-dams", "Small Dams", "point", "Mountain", { color: "#0f766e" }),
+      L("irr-tubewells", "SCARP Tubewells", "point", "Droplets", { styleBy: "status", statusColors: { Operational: "#0ca30c", "Non-operational": "#d03b3b", Unknown: "#8b9590" } }),
+      L("irr-pumping", "Drainage Pumping Stations", "point", "Fan", { color: "#7c4a1e" }),
+      L("irr-lakes", "Lakes, Reservoirs & Dhands", "polygon", "Waves", { color: "#38bdf8" }),
     ],
   },
   {
@@ -417,7 +433,7 @@ export const DEPARTMENTS = [
 // ---- Derived lookups ---------------------------------------------------------
 export const DEPT_BY_ID = Object.fromEntries(DEPARTMENTS.map((d) => [d.id, d]));
 export const LAYERS = DEPARTMENTS.flatMap((d) =>
-  d.layers.map((l) => ({ ...l, dept: d.id, color: l.color || d.color }))
+  d.layers.map((l) => ({ ...l, dept: d.id, color: l.color || d.color, real: l.real ?? !!d.real }))
 );
 export const LAYER_BY_ID = Object.fromEntries(LAYERS.map((l) => [l.id, l]));
 
@@ -426,7 +442,8 @@ export const PRESETS = [
   { id: "schemes", name: "Development schemes", icon: "ClipboardList", layers: ["adp-schemes"] },
   { id: "health-edu", name: "Health & education access", icon: "HeartPulse", layers: ["health-tertiary", "health-dhq", "health-thq", "health-rhc", "health-bhu", "sch-secondary", "col-degree", "uni-public"] },
   { id: "connectivity", name: "Roads & mobility", icon: "Route", layers: ["ws-highways", "ws-roads", "ws-bridges", "tr-bus-routes", "tr-terminals", "smta-corridors", "smta-stations"] },
-  { id: "water", name: "Water & irrigation", icon: "Waves", layers: ["irr-canals", "irr-drains", "irr-barrages", "irr-dams", "phe-water", "phe-ro"] },
+  { id: "water", name: "Water & irrigation", icon: "Waves", layers: ["irr-canals", "irr-channels", "irr-drains", "irr-barrages", "irr-regulators", "irr-lakes"] },
+  { id: "irrigation", name: "Irrigation (real data)", icon: "BadgeCheck", layers: ["irr-canals", "irr-channels", "irr-drains", "irr-bunds", "irr-barrages", "irr-dams", "irr-tubewells", "irr-pumping", "irr-lakes"] },
   { id: "energy", name: "Energy & economy", icon: "Zap", layers: ["en-power", "en-wind", "en-solar", "en-grid", "en-coal", "ag-markets", "food-godowns"] },
   { id: "safety", name: "Public safety", icon: "Shield", layers: ["pol-stations", "pol-offices", "home-prisons", "home-rescue", "lg-fire"] },
   { id: "environment", name: "Environment & heritage", icon: "Trees", layers: ["fr-forests", "fr-mangroves", "wl-protected", "wl-dolphin", "wl-wetlands", "cu-heritage", "cu-museums"] },

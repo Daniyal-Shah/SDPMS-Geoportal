@@ -39,11 +39,11 @@
   "sit-parks": 8,
   "sit-centres": 30,
   "sit-wifi": 46,
-  "irr-canals": 15,
-  "irr-drains": 4,
-  "irr-bunds": 2,
-  "irr-barrages": 29,
-  "irr-dams": 34,
+  "irr-canals": 244,
+  "irr-drains": 955,
+  "irr-bunds": 126,
+  "irr-barrages": 3,
+  "irr-dams": 207,
   "phe-water": 540,
   "phe-drainage": 270,
   "phe-ro": 720,
@@ -78,6 +78,15 @@
   "home-rescue": 72,
   "home-safecity": 248,
   "rh-warehouses": 65,
-  "rh-housing": 140
+  "rh-housing": 140,
+  "irr-channels": 1613,
+  "irr-command": 69,
+  "irr-lakes": 17,
+  "irr-pumping": 209,
+  "irr-regulators": 1083,
+  "irr-tubewells": 4248
+ },
+ "real": {
+  "irrigation": "Irrigation Department, Govt of Sindh (KMZ, Dec 2026)"
  }
 }

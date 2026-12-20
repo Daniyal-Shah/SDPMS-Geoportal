@@ -6,6 +6,7 @@
 
 const live = "Demo layers live";
 const planned = "Planned";
+const real = "Real data integrated";
 
 const rows = [
   ["Agriculture, Supply & Prices Department", "https://agri.sindh.gov.pk/", "PD", "Research farms, extension offices, mandis, labs; crop area & production", 1, live, "agri", true],
@@ -36,7 +37,7 @@ const rows = [
   ["Information Department", "https://information.sindh.gov.pk/", "N", "Press releases & campaigns", 3, planned],
   ["Inter Provincial Coordination Department", "https://ipc.sindh.gov.pk/", "N", "Inter-provincial matters", 3, planned],
   ["Investment Department", "https://sindhinvestment.gos.pk/", "PA", "Investment projects & PPP sites", 2, planned],
-  ["Irrigation Department", "https://irrigation.sindh.gov.pk/", "LPA", "Barrages, canals, drains, bunds, small dams", 1, live, "irrigation", true],
+  ["Irrigation Department", "https://irrigation.sindh.gov.pk/", "LPA", "Canals, command areas, drains, bunds, regulators, small dams, SCARP tubewells, pumping stations, lakes (real data)", 1, real, "irrigation", true],
   ["Karachi Fisheries Harbour Authority", "https://kfha.sindh.gov.pk/", "P", "Harbour facilities & landings", 2, planned],
   ["Labour & Human Resources Department", "https://lhr.sindh.gov.pk/", "PD", "Registered factories, labour colonies, SESSI facilities", 2, planned],
   ["Law Department", "https://sindhlaws.gov.pk/", "N", "Legislation register", 3, planned],

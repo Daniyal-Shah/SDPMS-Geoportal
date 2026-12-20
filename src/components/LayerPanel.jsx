@@ -77,7 +77,7 @@ export default function LayerPanel({ data, active, setActive, focusDistrict, col
                     <div className="lp-dept-row" onClick={() => toggleOpen(d.id)}>
                       <span className="lp-badge" style={{ background: d.color }}><Icon name={d.icon} size={15} /></span>
                       <span className="lp-name">
-                        {d.short}
+                        {d.short}{d.real && <span className="tag-real" title={d.source}>REAL DATA</span>}
                         <small>{d.layers.length} layer{d.layers.length > 1 ? "s" : ""} · {fmtInt(total)} records{d.recommended ? " · suggested" : ""}</small>
                       </span>
                       <span

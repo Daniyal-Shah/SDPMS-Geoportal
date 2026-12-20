@@ -65,6 +65,7 @@ export default function FeatureDrawer({ data, selection, nearbyKm, setNearbyKm, 
         <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginTop: 4 }}>
           <span className="chip"><span className="dot" style={{ background: D.color }} />{D.short}</span>
           <span className="chip"><Icon name={L.icon} size={12} /> {L.name}</span>
+          {L.real && <span className="chip chip-real" title={D.source}><Icon name="BadgeCheck" size={12} /> Real data</span>}
         </div>
         <h2>{p.name}</h2>
         <div className="muted small" style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center" }}>
@@ -95,7 +96,7 @@ export default function FeatureDrawer({ data, selection, nearbyKm, setNearbyKm, 
             )}
           </>
         )}
-        <Photos color={statusColor} count={isScheme ? p.photos : 3} label={isScheme ? "Site photo" : "Geo-tagged photo"} />
+        <Photos color={statusColor} count={isScheme ? p.photos : L.real ? 0 : 3} label={isScheme ? "Site photo" : "Geo-tagged photo"} />
         <div className="kv">
           {attrs.map(([k, v]) => [<div key={k + "k"} className="k">{fieldLabel(k)}</div>, <div key={k + "v"} className="v">{fieldValue(k, v)}</div>])}
         </div>

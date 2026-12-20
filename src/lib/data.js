@@ -41,7 +41,7 @@ export function statusTone(s) {
   if (!s) return "none";
   if (GOOD.has(s)) return "good";
   if (WARN.has(s)) return "warning";
-  if (/non-functional|closed|offline|dangerous|poor|damaged|delayed|vulnerable/i.test(s)) return "critical";
+  if (/non-functional|non-?\s?operational|closed|offline|dangerous|poor|damaged|delayed|vulnerable/i.test(s)) return "critical";
   return "none";
 }
 export const TONE_COLOR = { good: "var(--good)", warning: "var(--warning)", critical: "var(--critical)", none: "var(--text-3)" };
@@ -153,6 +153,8 @@ function buildIndicators(data) {
     { key: "schoolsPer10k", group: "Social services", label: "Govt schools per 10k people", unit: "per 10k", dept: "School Education", values: perPop(countWhere(data, schools), 1e4), fmt: "1" },
     { key: "closedSchoolsPct", group: "Social services", label: "Closed schools", unit: "%", dept: "School Education", higherIsWorse: true, values: ratio(countWhere(data, schools, (p) => p.status === "Closed"), countWhere(data, schools)), fmt: "pct" },
     { key: "waterFunctionalPct", group: "Infrastructure", label: "Functional water schemes & RO plants", unit: "%", dept: "PHE & RD", values: ratio(countWhere(data, water, (p) => p.status === "Functional"), countWhere(data, water)), fmt: "pct" },
+    { key: "tubewellOkPct", group: "Irrigation (real data)", label: "SCARP tubewells operational (of those with a status)", unit: "%", dept: "Irrigation Department (real data)", real: true, values: (() => { const ok = countWhere(data, ["irr-tubewells"], (p) => p.status === "Operational"), rated = countWhere(data, ["irr-tubewells"], (p) => p.status !== "Unknown"); return Object.fromEntries(DISTRICTS.map((d) => [d.id, (rated[d.id] || 0) >= 20 ? ((ok[d.id] || 0) / rated[d.id]) * 100 : null])); })(), fmt: "pct" },
+    { key: "canalDensity", group: "Irrigation (real data)", label: "Canal & channel length per 100 km²", unit: "km per 100 km²", dept: "Irrigation Department (real data)", real: true, values: (() => { const km = sumWhere(data, ["irr-canals", "irr-channels"], "lengthKm"); return Object.fromEntries(DISTRICTS.map((d) => [d.id, km[d.id] ? (km[d.id] / (data.areaById[d.id] || 1)) * 100 : null])); })(), fmt: "1" },
     { key: "poorRoadsPct", group: "Infrastructure", label: "Roads in poor condition", unit: "% of segments", dept: "Works & Services", higherIsWorse: true, values: ratio(countWhere(data, ["ws-roads"], (p) => p.condition === "Poor"), countWhere(data, ["ws-roads"])), fmt: "pct" },
     { key: "policePer100k", group: "Public safety", label: "Police stations per 100k people", unit: "per 100k", dept: "Sindh Police", values: perPop(countWhere(data, ["pol-stations"]), 1e5), fmt: "1" },
   ];

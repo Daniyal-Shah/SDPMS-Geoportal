@@ -4,7 +4,7 @@
 
 This is a demonstration prototype. It brings the ADP schemes from SDPMS (Sindh Development Portfolio Management System) together with infrastructure and service data from line departments, shown on one map and in executive dashboards.
 
-> ⚠️ **All data is synthetic (dummy) and is for demonstration only.** Facility names, locations and figures are generated. Well-known landmarks such as barrages, universities, heritage sites and BRT lines use approximate real locations, but their attribute values are also dummy.
+> ⚠️ **Data is synthetic (dummy) except for the Irrigation Department.** The irrigation layers are the department's real GIS data (see "Real data: Irrigation" below). All other facility names, locations and figures are generated. Well-known landmarks such as universities, heritage sites and BRT lines use approximate real locations, but their attribute values are also dummy.
 
 ---
 
@@ -29,13 +29,41 @@ An internet connection is needed for the basemap tiles (Esri / OpenStreetMap) an
 | Screen | What it shows |
 |---|---|
 | **Executive Overview** | KPIs, ADP trend (allocation, releases, expenditure), portfolio status, district choropleth, allocation by department, auto-generated key messages, service coverage by division |
-| **GIS Atlas** | 25 departments and 76 data layers, each switchable on or off. Thematic presets, search, district focus, choropleths for 26 indicators (with 3D columns), heatmap, 5 basemaps, legend. Click any feature to see details, linked ADP schemes, and what else is within 2, 5 or 10 km (useful for checking duplicate schemes or service gaps) |
+| **GIS Atlas** | 25 departments and 82 data layers, each switchable on or off. Thematic presets, search, district focus, choropleths for 28 indicators (with 3D columns), heatmap, 5 basemaps, legend. Click any feature to see details, linked ADP schemes, and what else is within 2, 5 or 10 km (useful for checking duplicate schemes or service gaps) |
 | **Departments** | One dashboard per department: records, functional status, headline metrics, records by district and layer, a searchable table with CSV export |
 | **Districts** | District profile: population, ADP portfolio, assets by department, comparison against the Sindh average with rank |
 | **Development Portfolio** | ADP 2026-27 scheme register with filters, a physical vs financial progress scatter (M&E red flags), and allocation by district |
 | **Data Integration** | Readiness matrix for all 87 departments and bodies (data type, phase), target architecture, and the minimum data standard |
 
 Departments with map layers: P&D (ADP schemes), Health, School Education, College Education, Universities & Boards, STEVTA, Population Welfare, Sports, Works & Services, Transport, SMTA (BRT), Local Government, Science & IT, Irrigation, PHE&RD, Energy, Agriculture, Livestock & Fisheries, Food, Forest, Wildlife, Culture & Tourism, Police, Home, Rehabilitation/PDMA.
+
+## Real data: Irrigation
+
+The Irrigation Department layers (11 layers, 8,774 features) come from the department's Google Earth export, `data-sources/irrigation/Irrigation Land.kmz`:
+
+- main and branch canals, distributaries, minors and wahs;
+- canal command areas, drains and flood bunds;
+- barrages, regulators and structures, and small dams;
+- SCARP tubewells (coloured by operational status), drainage pumping stations, and lakes.
+
+To refresh after a new export, replace the KMZ and run:
+
+```bash
+npm run import:irrigation      # needs Python 3; standard library only
+```
+
+The script `scripts/import_irrigation_kmz.py` does the following:
+
+- classifies every folder into a portal layer;
+- pulls attributes out of the popup text, such as canal GCA, CCA, bed width and dam parameters;
+- normalises tubewell status, power source and water quality across the ~15 source sheets;
+- removes duplicates and leaves out design or scratch folders;
+- assigns district and taluka from location, and simplifies lines;
+- re-links demo ADP schemes to real dams and regulators.
+
+It also writes `docs/irrigation-data-quality.md`, a note to share with the department.
+
+`npm run generate:data` never overwrites real layers, which are marked `real: true` in `src/config/catalog.js`. If you regenerate demo data, run `npm run import:irrigation` afterwards so that scheme links point at real assets.
 
 ## Plugging in real department data
 

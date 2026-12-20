@@ -836,6 +836,13 @@ fs.mkdirSync(path.join(DATA, "layers"), { recursive: true });
 fs.mkdirSync(path.join(DATA, "aggregates"), { recursive: true });
 const manifest = { generatedAt: new Date().toISOString(), seed: SEED, demo: true, layers: {} };
 for (const l of LAYERS) {
+  if (l.real) {
+    // Real departmental data (e.g. Irrigation KMZ) is never overwritten by demo data.
+    // Run `npm run import:irrigation` after this script to re-link schemes to real assets.
+    const p = path.join(DATA, "layers", `${l.id}.json`);
+    manifest.layers[l.id] = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")).features.length : 0;
+    continue;
+  }
   const fc = { type: "FeatureCollection", name: l.id, features: STORE[l.id] };
   fs.writeFileSync(path.join(DATA, "layers", `${l.id}.json`), JSON.stringify(fc));
   manifest.layers[l.id] = STORE[l.id].length;
@@ -846,5 +853,5 @@ fs.writeFileSync(path.join(DATA, "manifest.json"), JSON.stringify(manifest, null
 const total = Object.values(manifest.layers).reduce((a, b) => a + b, 0);
 console.log(Object.entries(manifest.layers).map(([k, v]) => `${k}:${v}`).join("  "));
 console.log(`\n${LAYERS.length} layers, ${total} features. ADP 2026-27 allocation Rs ${alloc2627.toFixed(1)} bn across ${sch.length} schemes.`);
-const empty = LAYERS.filter((l) => !STORE[l.id].length).map((l) => l.id);
+const empty = LAYERS.filter((l) => !l.real && !STORE[l.id].length).map((l) => l.id);
 if (empty.length) { console.error("EMPTY LAYERS:", empty); process.exit(1); }

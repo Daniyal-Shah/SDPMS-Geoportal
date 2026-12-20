@@ -24,7 +24,7 @@ const DEPT_METRICS = {
   smta: [["lengthKm", "Corridor length (km)"], ["dailyRiders", "Daily BRT riders"]],
   lgd: [["fireTenders", "Fire tenders"], ["budgetM", "Council budgets", null, "rsm"]],
   sit: [["dailyUsers", "Wi-Fi users / day"], ["startups", "Start-ups incubated"]],
-  irrigation: [["lengthKm", "Canals & drains (km)"], ["storageAF", "Small-dam storage (acre-ft)"]],
+  irrigation: [["lengthKm", "Canals, drains & bunds (km)"], ["capacityCusecs", "Drainage pumping capacity (cusecs)"]],
   phe: [["beneficiaries", "Population served"]],
   energy: [["capacityMW", "Installed capacity (MW)"]],
   agri: [["dailyArrivalsTons", "Market arrivals (t/day)"], ["farmersRegistered", "Farmers registered"]],
@@ -69,7 +69,7 @@ export default function DepartmentsPage({ data, focus, setFocus, openInAtlas }) 
                       <div className="dc-top">
                         <div className="dc-icon" style={{ background: d.color }}><Icon name={d.icon} size={20} /></div>
                         <div style={{ minWidth: 0 }}>
-                          <div className="dc-name">{d.name}</div>
+                          <div className="dc-name">{d.name}{d.real && <span className="tag-real" title={d.source}>REAL DATA</span>}</div>
                           <div className="muted small" style={{ marginTop: 2 }}>{d.layers.length} data layer{d.layers.length > 1 ? "s" : ""}{d.recommended ? " · suggested addition" : ""}</div>
                         </div>
                       </div>
@@ -146,7 +146,7 @@ function DeptDetail({ data, dept, back, openInAtlas }) {
         </div>
 
         <div className="grid kpis" style={{ marginBottom: 14 }}>
-          <KPI icon="Database" label="Records received" value={fmtInt(st.total)} sub={`${dept.layers.length} layers · synced 15 Dec 2026`} color={dept.color} />
+          <KPI icon="Database" label="Records received" value={fmtInt(st.total)} sub={`${dept.layers.length} layers · ${dept.real ? "real data, imported 20 Dec 2026" : "synced 15 Dec 2026"}`} color={dept.color} />
           <KPI icon="CircleCheck" label="Functional / good condition" value={st.goodPct == null ? "-" : fmtPct(st.goodPct)} sub={`${fmtInt(st.tones.critical)} non-functional / poor`} color="var(--good)" />
           {metrics.slice(0, 2).map((m) => <KPI key={m.label} icon="Activity" label={m.label} value={m.f === "rsm" ? fmtRsM(m.value) : fmtCompact(m.value)} color="var(--series-1)" />)}
           {dept.id !== "pnd" && <KPI icon="ClipboardList" label="Linked ADP schemes" value={fmtInt(st.schemes)} sub={`${fmtRsM(st.allocationM)} allocated 2026-27`} color="#0f7a4a" />}
@@ -167,9 +167,9 @@ function DeptDetail({ data, dept, back, openInAtlas }) {
             )}
             <Card title="Data source & integration">
               <div className="kv">
-                <div className="k">Feed</div><div className="v">GeoJSON demo feed (/data/layers)</div>
-                <div className="k">Target integration</div><div className="v">REST API / database view from the {dept.short} MIS</div>
-                <div className="k">Update frequency</div><div className="v">{dept.id === "pnd" ? "Live (SDPMS)" : "Monthly (proposed)"}</div>
+                <div className="k">Feed</div><div className="v">{dept.real ? dept.source : "GeoJSON demo feed (/data/layers)"}</div>
+                <div className="k">Target integration</div><div className="v">{dept.real ? "Re-import each new official export; later a direct link to the department's GIS" : `REST API / database view from the ${dept.short} MIS`}</div>
+                <div className="k">Update frequency</div><div className="v">{dept.id === "pnd" ? "Live (SDPMS)" : dept.real ? "On each new export (monthly proposed)" : "Monthly (proposed)"}</div>
                 <div className="k">ADP schemes linked to assets</div><div className="v">{fmtInt(st.linkedSchemes)} of {fmtInt(deptSchemes.length)}</div>
               </div>
             </Card>

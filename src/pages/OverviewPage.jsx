@@ -22,7 +22,7 @@ export default function OverviewPage({ data, openInAtlas, openDistrictProfile, o
     return { alloc, rel, exp, cost, status, bySector, funding };
   }, [S]);
 
-  const integrated = ALL_DEPARTMENTS.filter((d) => d.status === "Demo layers live").length;
+  const integrated = ALL_DEPARTMENTS.filter((d) => d.status === "Demo layers live" || d.status === "Real data integrated").length;
   const ind = data.indicatorList.find((i) => i.key === mapInd);
 
   // Division coverage table
@@ -45,6 +45,12 @@ export default function OverviewPage({ data, openInAtlas, openDistrictProfile, o
     S.filter((s) => s.status === "Delayed").forEach((s) => (delayedBy[s.district] = (delayedBy[s.district] || 0) + 1));
     const topDelay = Object.entries(delayedBy).sort((a, b) => b[1] - a[1])[0];
     out.push({ t: `${fmtInt(m.status.Delayed)} schemes (${fmtPct(pct(m.status.Delayed, S.length))}) are behind schedule. ${DISTRICT_BY_ID[topDelay[0]].name} has the most, with ${topDelay[1]}.`, action: () => openInAtlas({ layers: ["adp-schemes"], district: topDelay[0] }), cta: "See on map" });
+    const tw = data.layers["irr-tubewells"].features.map((f) => f.properties).filter((p) => p.status !== "Unknown");
+    const twBad = tw.filter((p) => p.status === "Non-operational").length;
+    const byD = {};
+    for (const p of tw) { const d = (byD[p.district] ||= { n: 0, bad: 0 }); d.n++; if (p.status === "Non-operational") d.bad++; }
+    const worst = Object.entries(byD).filter(([k, v]) => k !== "undefined" && k !== "null" && v.n >= 50).sort((a, b) => b[1].bad / b[1].n - a[1].bad / a[1].n)[0];
+    if (worst) out.push({ real: true, t: `Real data: ${fmtInt(twBad)} of the ${fmtInt(tw.length)} SCARP tubewells with a recorded status (${fmtPct(pct(twBad, tw.length))}) are non-operational. ${DISTRICT_BY_ID[worst[0]].name} is worst, at ${fmtPct(pct(worst[1].bad, worst[1].n))}.`, action: () => openInAtlas({ layers: ["irr-tubewells", "irr-channels", "irr-drains"], district: worst[0] }), cta: "See on map" });
     const ro = data.layers["phe-ro"].features.filter((f) => f.properties.district === "tharparkar");
     const roBad = ro.filter((f) => f.properties.status !== "Functional").length;
     out.push({ t: `${fmtPct(pct(roBad, ro.length))} of the ${fmtInt(ro.length)} RO plants in Tharparkar are non-functional or under repair.`, action: () => openInAtlas({ layers: ["phe-ro", "phe-water"], district: "tharparkar" }), cta: "See on map" });

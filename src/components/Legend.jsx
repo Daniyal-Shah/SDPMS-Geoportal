@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
-import { LAYER_BY_ID, DEPT_BY_ID, SCHEME_STATUS_COLOR, ROAD_CONDITION_COLOR } from "../config/catalog";
+import { LAYER_BY_ID, DEPT_BY_ID, SCHEME_STATUS_COLOR, ROAD_CONDITION_COLOR, CANAL_CLASS_COLOR } from "../config/catalog";
 import { fmtInt } from "../lib/format";
 import Icon from "./Icon";
 
@@ -45,14 +45,17 @@ export default function Legend({ data, active, choropleth }) {
             return (
               <div key={id}>
                 <div className="lg-row">
-                  {L.geom === "point" && <span className="lg-swatch" style={{ background: L.styleBy === "status" ? "#2a78d6" : L.color }}><Icon name={L.icon} size={10} strokeWidth={2.6} /></span>}
-                  {L.geom === "line" && <span className="lg-line" style={{ background: L.styleBy === "condition" ? "linear-gradient(90deg,#0ca30c,#eda100,#d03b3b)" : L.color }} />}
+                  {L.geom === "point" && <span className="lg-swatch" style={{ background: L.styleBy === "status" ? Object.values(L.statusColors || SCHEME_STATUS_COLOR)[0] : L.color }}><Icon name={L.icon} size={10} strokeWidth={2.6} /></span>}
+                  {L.geom === "line" && <span className="lg-line" style={{ background: L.styleBy === "condition" ? "linear-gradient(90deg,#0ca30c,#eda100,#d03b3b)" : L.styleBy === "canalClass" ? "linear-gradient(90deg,#0b4a85,#63a6ee)" : L.color }} />}
                   {L.geom === "polygon" && <span className="lg-poly" style={{ background: L.color + "55", borderColor: L.color }} />}
                   <span className="nm" title={`${D.short}: ${L.name}`}>{L.name}</span>
                   <span className="muted">{fmtInt(data.layers[id].features.length)}</span>
                 </div>
                 {L.styleBy === "status" && (
-                  <div className="lg-sub">{Object.entries(SCHEME_STATUS_COLOR).map(([s, c]) => <span key={s} className="status"><span className="dot" style={{ background: c }} />{s}</span>)}</div>
+                  <div className="lg-sub">{Object.entries(L.statusColors || SCHEME_STATUS_COLOR).map(([s, c]) => <span key={s} className="status"><span className="dot" style={{ background: c }} />{s}</span>)}</div>
+                )}
+                {L.styleBy === "canalClass" && (
+                  <div className="lg-sub">{Object.entries(CANAL_CLASS_COLOR).filter(([k]) => data.layers[id].features.some((f) => f.properties.canalClass === k)).map(([s, c]) => <span key={s} className="status"><span className="dot" style={{ background: c }} />{s}</span>)}</div>
                 )}
                 {L.styleBy === "condition" && (
                   <div className="lg-sub">{Object.entries(ROAD_CONDITION_COLOR).map(([s, c]) => <span key={s} className="status"><span className="dot" style={{ background: c }} />{s === "Under Construction" ? "Under constr. (dashed)" : s}</span>)}</div>
