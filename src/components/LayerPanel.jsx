@@ -1,16 +1,36 @@
 import { useMemo, useState } from "react";
-import { Check, Minus, ChevronRight, ChevronDown, Search, X, Dot, Spline, Square } from "lucide-react";
+import { Check, Minus, ChevronRight, ChevronDown, Search, X, Dot, Spline, Square, ListFilter, RotateCcw } from "lucide-react";
 import { DEPARTMENTS, SECTORS, PRESETS } from "../config/catalog";
 import { fmtInt } from "../lib/format";
 import Icon from "./Icon";
+import FacetFilter from "./FacetFilter";
+import { LAYER_BY_ID } from "../config/catalog";
+import { hasActiveFilter, visibleFeatureCount } from "../lib/facets";
 
 const GEOM_ICON = { point: Dot, line: Spline, polygon: Square };
 
-export default function LayerPanel({ data, active, setActive, focusDistrict, collapsed }) {
-  const [open, setOpen] = useState(() => new Set(["pnd", "health"]));
+export default function LayerPanel({ data, active, setActive, focusDistrict, collapsed, filters = {}, setFilters }) {
+  const [open, setOpen] = useState(() => new Set(["pnd", "health", "irrigation"]));
+  const [openFilters, setOpenFilters] = useState(() => new Set());
   const [q, setQ] = useState("");
 
-  const count = (lid) => (focusDistrict ? data.countsByLayerDistrict[lid]?.[focusDistrict] || 0 : data.layers[lid].features.length);
+  const totalOf = (lid) => (focusDistrict ? data.countsByLayerDistrict[lid]?.[focusDistrict] || 0 : data.layers[lid].features.length);
+  const shown = useMemo(() => {
+    const out = {};
+    for (const [lid, lf] of Object.entries(filters)) if (hasActiveFilter(lf)) out[lid] = visibleFeatureCount(data.layers[lid].features, LAYER_BY_ID[lid], lf, focusDistrict);
+    return out;
+  }, [filters, focusDistrict, data]);
+  const count = (lid) => shown[lid] ?? totalOf(lid);
+  const anyFilter = Object.keys(shown).length > 0;
+  const setLayerFilter = (lid, lf) => {
+    setFilters({ ...filters, [lid]: lf });
+    if (!active.has(lid)) setActive(new Set([...active, lid]));
+  };
+  const toggleFilters = (lid) => {
+    const n = new Set(openFilters);
+    n.has(lid) ? n.delete(lid) : n.add(lid);
+    setOpenFilters(n);
+  };
   const s = q.trim().toLowerCase();
   const filtered = useMemo(
     () => DEPARTMENTS.map((d) => ({ ...d, layers: d.layers.filter((l) => !s || l.name.toLowerCase().includes(s) || d.name.toLowerCase().includes(s)) })).filter((d) => d.layers.length),
@@ -44,7 +64,10 @@ export default function LayerPanel({ data, active, setActive, focusDistrict, col
             <h2>Data layers</h2>
             <div className="muted small">{activeCount} layers on · {fmtInt(activeFeatures)} features</div>
           </div>
-          <button className="btn sm ghost" onClick={() => setActive(new Set())} title="Turn all layers off"><X size={14} /> Clear</button>
+          <div style={{ display: "flex", gap: 4 }}>
+            {anyFilter && <button className="btn sm ghost" onClick={() => setFilters({})} title="Show every feature again in all filtered layers"><RotateCcw size={13} /> Reset filters</button>}
+            <button className="btn sm ghost" onClick={() => setActive(new Set())} title="Turn all layers off"><X size={14} /> Clear</button>
+          </div>
         </div>
         <div className="tb-group" style={{ marginTop: 10, boxShadow: "none" }}>
           <div className="search-box" style={{ flex: 1 }}>
@@ -98,12 +121,28 @@ export default function LayerPanel({ data, active, setActive, focusDistrict, col
                         {d.layers.map((l) => {
                           const G = GEOM_ICON[l.geom];
                           const isOn = active.has(l.id);
+                          const filtered = l.id in shown;
+                          const fOpen = openFilters.has(l.id);
                           return (
-                            <div key={l.id} className="lp-layer" onClick={() => toggleLayer(l.id)} role="checkbox" aria-checked={isOn}>
-                              <span className={`check ${isOn ? "on" : ""}`} style={isOn ? { background: d.color } : undefined}>{isOn && <Check size={12} strokeWidth={3.5} />}</span>
-                              <span className="geom-glyph" title={l.geom}><G size={l.geom === "point" ? 22 : 13} /></span>
-                              <span style={{ flex: 1, minWidth: 0 }}>{l.name}</span>
-                              <span className="cnt">{fmtInt(count(l.id))}</span>
+                            <div key={l.id}>
+                              <div className="lp-layer" onClick={() => toggleLayer(l.id)} role="checkbox" aria-checked={isOn}>
+                                <span className={`check ${isOn ? "on" : ""}`} style={isOn ? { background: d.color } : undefined}>{isOn && <Check size={12} strokeWidth={3.5} />}</span>
+                                <span className="geom-glyph" title={l.geom}><G size={l.geom === "point" ? 22 : 13} /></span>
+                                <span style={{ flex: 1, minWidth: 0 }}>{l.name}</span>
+                                <span className={`cnt ${filtered ? "cnt-filtered" : ""}`} title={filtered ? `${fmtInt(count(l.id))} of ${fmtInt(totalOf(l.id))} shown (filtered)` : undefined}>
+                                  {filtered ? `${fmtInt(count(l.id))}/${fmtInt(totalOf(l.id))}` : fmtInt(count(l.id))}
+                                </span>
+                                {l.facets && (
+                                  <button className={`lp-filter-btn ${fOpen ? "open" : ""} ${filtered ? "active" : ""}`} onClick={(e) => { e.stopPropagation(); toggleFilters(l.id); }}
+                                    title={`Choose which ${l.name.toLowerCase()} to show`} aria-expanded={fOpen}>
+                                    <ListFilter size={13} />
+                                  </button>
+                                )}
+                              </div>
+                              {fOpen && l.facets && (
+                                <FacetFilter layer={LAYER_BY_ID[l.id]} features={data.layers[l.id].features} layerFilter={filters[l.id]} focusDistrict={focusDistrict} color={d.color}
+                                  onChange={(lf) => setLayerFilter(l.id, lf)} />
+                              )}
                             </div>
                           );
                         })}

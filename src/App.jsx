@@ -61,6 +61,7 @@ export default function App() {
     setAtlas((a) => ({
       ...a,
       active: layers ? new Set(layers) : a.active,
+      filters: layers ? {} : a.filters,
       focusDistrict: district !== undefined ? district : a.focusDistrict,
       selected: select ? { featureId: select } : district ? { district } : null,
       flyTo: select && data?.featureById.get(select) ? { center: anchorOf(data.featureById.get(select).feature.geometry), zoom: data.featureById.get(select).feature.geometry.type === "Point" ? 12.5 : 10, n: Date.now() } : a.flyTo,

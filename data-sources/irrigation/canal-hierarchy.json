@@ -1,0 +1,9168 @@
+{
+"source": "Irrigation Department GIS portal (irrigation.sindh.gov.pk/gis/gismaps) layer menu, captured 20 Dec 2026",
+"paths": [
+[
+"Guddu"
+],
+[
+"Guddu",
+"Ghotki Feeder"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Sehar Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Sehar Wah",
+"Dahar Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Sehar Wah",
+"Nasir Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Sehar Wah",
+"Reti Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahro Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Korai  Distry"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Sonan Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Bori Upper Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Chandio Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Chandio Minor",
+"Hussaini Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Guhram Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Guhram Minor",
+"Khambhra Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahro Link"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Bandh Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Bagodraho Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Rawanti Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Qadirpur Minor I"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Qadirpur Minor I",
+"Qadirpur Minor II"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Qadirpur Minor I",
+"Qadirpur Minor II",
+"Tibi Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Thatt Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Kheraj Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Nauraja Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Sabani Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Kotri Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Sangrar Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Rohri Forest Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Rohri Forest Minor",
+"Garkino Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Rohri Forest Minor",
+"Garkino Minor",
+"Bhiro Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Rohri Forest Minor",
+"Sangi Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Bakro Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Bori Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dilwaro Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dub Minor II"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dahar Wah Upper"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dahar Wah Upper",
+"Nihal Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dahar Wah Upper",
+"Nihal Wah",
+"Likpur Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dahar Wah Upper",
+"Narli Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dahar Wah Upper",
+"Narli Minor",
+"Shah Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dahar Wah Upper",
+"Malir Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dahar Wah Upper",
+"Rind Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Qazi Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Qazi Wah",
+"Mithri Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Qazi Wah",
+"Barri Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Qazi Wah",
+"Dingro Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Qazi Wah",
+"Mahesro Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Lundi Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dingro Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dingro Wah",
+"Jam Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dingro Wah",
+"Jari Wah Old"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dingro Wah",
+"Jari Wah Old",
+"Bago Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Dingro Wah",
+"Nara Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahesro Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahesro Wah",
+"Agro Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Kamal Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Kamal Wah",
+"Salhani Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Pir Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Janib Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Kander Distry"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Kander Distry",
+"Gaji Minor Lower"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Kander Distry",
+"Kandi Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Dahar Wah Lower"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Dahar Wah Lower",
+"Jado Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Dahar Wah Lower",
+"Jado Minor",
+"Jhanghan Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Dahar Wah Lower",
+"Jado Minor",
+"Junas Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Dahar Wah Lower",
+"Gaji Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Dahar Wah Lower",
+"Pitafi Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Dahar Wah Lower",
+"Pitafi Minor",
+"Kundho Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Dahar Wah Lower",
+"Desert Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Shair Khan Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Bakro Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Chatto Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Dub Minor I"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Kalwali Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Langho Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Saidpur Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Mahi Wah",
+"Tig Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Bambly Sub Branch"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Imam Wah"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Lath Waro Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Makhi Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Makhi Minor",
+"Mahar Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Mubarakpur Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Jindo Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Sher Ali Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Jarwar Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Jarwar Minor",
+"Lund Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Chandio Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Masu Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Mirpur Forest Minor"
+],
+[
+"Guddu",
+"Ghotki Feeder",
+"Masu Wah",
+"Mirpur Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Garhi Hassan Branch"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Garhi Hassan Branch",
+"Garhi Hassan Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Garhi Hassan Branch",
+"Garhi Hassan Distry",
+"Bahadurpur Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Garhi Hassan Branch",
+"Garhi Hassan Distry",
+"Bhutta Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Garhi Hassan Branch",
+"Hairo Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Garhi Hassan Branch",
+"Dubi Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Garhi Hassan Branch",
+"Hairdin Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Garhi Hassan Branch",
+"Mistry Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Toj Sub Branch"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Toj Sub Branch",
+"Kajli Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Toj Sub Branch",
+"Mari Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Ahmed Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Bughti Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Jangoo Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"New Manghi Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Thariri Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Tharo Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Tharo Distry",
+"Tharo Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Buxapur Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Buxio Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Desert Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Fall Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Old Manghi Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Desert Canal",
+"Qaisar Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Kandh Kot Branch"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Kandh Kot Branch",
+"Chandoor Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Kandh Kot Branch",
+"Suhryani Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Kandh Kot Branch",
+"Murad Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Kandh Kot Branch",
+"Murad Distry",
+"Jakhrani Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Kandh Kot Branch",
+"Thallo Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Kandh Kot Branch",
+"Zorghar Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Faizabad Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Faizabad Distry",
+"Adio Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Faizabad Distry",
+"Kashmore Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Frontier Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Frontier Distry",
+"Risaldar Minor"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Sone Distry"
+],
+[
+"Guddu",
+"Desert Pat Feeder",
+"Selachi Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Sone Wah Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Zerkharl Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Koreja Branch"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Koreja Branch",
+"Old Hazaro Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Koreja Branch",
+"Rahimabad Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Koreja Branch",
+"Allahandho Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Tajo Sub Branch"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Tajo Sub Branch",
+"Kotri Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Ahsan Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Ahsan Distry",
+"Beero Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Bhatti Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Channa Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Dil Murad Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Ghari Chand Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Gul Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Hamayun Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Kalhora Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Katta Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Khan Wah Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"New Hazaro Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Buriro Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Lal Shahbaz Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Lund Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Shahpur Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Eden Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Mirza Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Mirza Wah",
+"Mirpur Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Noor Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Noor Wah",
+"Raj Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Noor Wah",
+"Ahmad Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Noor Wah",
+"Jani Dero Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Begari Canal",
+"Seer Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Chitti Canal"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch",
+"Distry 2L"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch",
+"Distry 2R"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch",
+"Distry 3L"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch",
+"Distry 4R"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch",
+"Distry 5L"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch",
+"Distry 5R"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch",
+"Distry 6L"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch",
+"Distry 6R"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Choi Branch",
+"Distry 7L"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Shair kot Branch"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Amrote Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Khan pur Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Noon Minor 1"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Noon Minor 2"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Rustum Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Wazira Abad Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Bhayo Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Chutta Begari Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Jaro Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Jaro Wah",
+"Lakhi Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Mir Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Mungur Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Rais Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Rais Wah",
+"Metar Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Canal",
+"Yasin Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Tangwani Branch"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Unar Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Nasir Branch"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Nasir Branch",
+"Bitti Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Nasir Branch",
+"Daho Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Nasir Branch",
+"Tagio Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Saifal Branch"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Saifal Branch",
+"Saifal Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Saifal Branch",
+"Allahabad Moosa Branch"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Saifal Branch",
+"Allahabad Moosa Branch",
+"Thul Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Saifal Branch",
+"Allahabad Moosa Branch",
+"Anees Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Ghouspur Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Hazaro Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Khariro Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Baragh Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Unar Canal",
+"Nar Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Noorpur Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Noorpur Distry",
+"Chachar Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Distry 1R"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Khahi Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Khahi Wah",
+"Gublo Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Labano Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Labano Distry",
+"Azim Abad Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sindh Dhoro Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"K.K.Feeder"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"K.K.Feeder",
+"Bahadranpur Distry"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"K.K.Feeder",
+"Gihalpur Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"K.K.Feeder",
+"Gandher Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Dadar Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Ditch Channel"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Goserji Minor I"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Goserji Minor I",
+"Goserji Minor II"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Sheeran Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Vakro Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Khoski Minor"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Mirzan Wah"
+],
+[
+"Guddu",
+"Begari Sindh Feeder",
+"Rajib Wah"
+],
+[
+"Guddu",
+"Ranee Canal"
+],
+[
+"Sukkur"
+],
+[
+"Sukkur",
+"Nara Canal"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Digri Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Digri Distry",
+"Digri Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Lakhaki Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Lakhaki Distry",
+"Mithrao Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Mureed Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Mureed Distry",
+"Mureed Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Sangro Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Sangro Distry",
+"Jarwar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Sangro Distry",
+"Chahu Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Belahro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Belahro Minor",
+"Khumbri Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Bhitaro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Gorchani Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Khatian Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Mir Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Potho Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Tando Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Bittor Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"West Branch",
+"Doulat Pur Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Bareji Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Daleri Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Daleri Distry",
+"Daleri Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Dengan Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Doso Dharo Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Doso Dharo Distry",
+"Old Doso Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Jauraiser Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Mirpur Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Mirpur Distry",
+"Mirpur Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Mirpur Distry",
+"Piro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Puran Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Puran Distry",
+"Puran Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Sanharo Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Sanharo Distry",
+"Sanharo Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Silore Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Bhurgari Feeder"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Bagi Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Barar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Dabko Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Dajharo Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Kaho Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Jam Sahib Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Jam Sahib Minor",
+"Jam Sahib Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Jam Sahib Minor",
+"Jam Sahib Minor",
+"Jam Sahib Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Twin",
+"Mari Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dim Branch"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dim Branch",
+"Mohammad Ali Wah"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dim Branch",
+"Shahdad Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dim Branch",
+"Bhiri Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dim Branch",
+"Gundan Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dim Branch",
+"Hyderi Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dim Branch",
+"Rawataini Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dim Branch",
+"Sanghar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch",
+"Bhiro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch",
+"Bijar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch",
+"Duthro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch",
+"Jhol Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch",
+"Kunro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch",
+"Liari Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch",
+"Sarki Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch",
+"Tail Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Shaho Branch",
+"Thahim Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dallor Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Dallor Distry",
+"Dallor Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Mahi Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Rind Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Sadrat Minor I"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Sadrat Minor I",
+"Feeder Ex Sadrat Minor I"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Sadrat Minor II"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Sadrat Minor II",
+"Mohammad Khan"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Sinjhoro  Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Jamrao Canal Old",
+"Patoyon Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"Bustan Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"Bustan Distry",
+"Toban Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"Kunri Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"Rehmore Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"Sanwary Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"Ashabo Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"Kinjhagi Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"Nabiser Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"New Minor Sysrem"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"New Minor Sysrem",
+"Bodar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Nabiser Branch",
+"New Minor Sysrem",
+"Gapno Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Akoto Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Akoto Distry",
+"Dethi Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Akoto Distry",
+"Hota Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Akoto Distry",
+"Samroti Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Run Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Sher Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Akal Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Bilalani Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Dhoro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Diplo Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Fazal Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Sehri Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Naukot Branch",
+"Bhan Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Bhurgari Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Bhurgari Distry",
+"Kabool Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Dilshad Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Doso Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Lolan Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Lolan Distry",
+"Jalal Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Palli Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Palli Distry",
+"Atna Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Palli Distry",
+"Saidki Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Samaro Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Samaro Distry",
+"Bhambhra Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Silore Feeder"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Bugti Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Chach Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Chhatto Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Darello Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Dilyar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Gurki Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Hingorno Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"New Sunthi Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Old Sunthi Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Saifal Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Sial Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Sindhri Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mithrao Canal",
+"Toori Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Hiral Canal"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Hiral Canal",
+"Ahiro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Hiral Canal",
+"Boilo Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Hiral Canal",
+"Kandiaro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Hiral Canal",
+"Kangni Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Samarjo Branch"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Samarjo Branch",
+"Girhor Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Samarjo Branch",
+"Daro Bazar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Samarjo Branch",
+"Santor Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Samarjo Branch",
+"Tagusar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Chotiaroon Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Chotiaroon Distry",
+"Dhoro Janib Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Chotiaroon Distry",
+"Gharo Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Juma Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Khahi Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Khahi Distry",
+"Pithoro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Khori Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Lal Khan Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Sarhal Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Hathungo Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Jagir Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Rohro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Sadhno Minor II"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Sadhno Minor-3"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Khipro Canal",
+"Shah Bux Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Dhoro Naro Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Gamoory Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Soofi Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Thar Tail Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Attai Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Karna Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Chhore Wah"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Chhore Wah",
+"Mandhal Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Kot Wah"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Thar Canal",
+"Noor Wah"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Suhrab Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Baqar Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Baqar Distry",
+"Junejo Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Farash Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Heran Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Heran Distry",
+"Khadwari Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Samatri Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Sarhari Distry"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Puran Feeder"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Kanhar Feeder"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Kot Ghulam Muhammad Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mirpur Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Akanwaro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Baghdad Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Chuoundiko Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Dadu Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Dirgri Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Dodewari Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Faiz Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Faqirabad Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Gandahu Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Ghulam Hussain Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Kalar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Kamrahu Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Kathore Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Kiriri Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Laiwari Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Lukturko Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Malook Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Mumtaz Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Naoabad Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Pharyaro Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Pir Bux Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 104 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 104 RS  No Water Course"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 115 RS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 116 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 118 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 130 RS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 136 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 145 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 150 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 151 RS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 158 RS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 159 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 171 RS  No Water Course"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 186 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 186 RS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 196 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 203 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 205 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 214 LS"
+],
+[
+"Sukkur",
+"Nara Canal",
+"RD 45 RS  No Water Course"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Sadhno Minor-4"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Sahar Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Saido Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Samini Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Santrahu Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Sinhori Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Sorah Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Taj Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Tajjal Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Tando Mitha Khan Minor"
+],
+[
+"Sukkur",
+"Nara Canal",
+"Theba Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Dhadhano Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Kalra Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Sanesa Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Sanwari Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Pandhro Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Pandhro Wah",
+"Kandiari Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Pandhro Wah",
+"Kubber Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Pandhro Wah",
+"Lashari Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Pandhro Wah",
+"Sutiaro Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Nawaz Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Nawaz Wah",
+"Bhangho Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Nawaz Wah",
+"Khinyari Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Nawaz Wah",
+"Ratter Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Ganj Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Ganj Wah",
+"Veho Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Ganj Wah",
+"Veho Wah",
+"Uman Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Ganj Wah",
+"Dareh Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Ganj Wah",
+"Daloor Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Ganj Wah",
+"Jajh Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Ganj Wah",
+"Ali Ganj Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Ganj Wah",
+"Hali Potta Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Ganj Wah",
+"Sangi Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Sone Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Bilawal Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Sadarang Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Khan Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah",
+"Machi Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah",
+"Mojai Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah",
+"Pir Wasan Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah",
+"Dhukkar Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah",
+"Gabbar Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah",
+"Imdad Ali Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah",
+"Juna Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah",
+"Kobri Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Ali Bahar Wah",
+"Lundi Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Bux Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Bux Wah",
+"Mohabat Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Bux Wah",
+"Mohabat Wah",
+"Mahar Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Faiz Bux Wah",
+"Dilwand Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Sanhroo Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Sanhroo Wah",
+"Patta Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Sathio Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Sathio Wah",
+"Gundera Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Sathio Wah",
+"Khairpur Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Shah Nawaz Wah"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Shah Nawaz Wah",
+"Jalalani Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Shah Nawaz Wah",
+"Junki Minor"
+],
+[
+"Sukkur",
+"Khairpur East Feeder",
+"Shah Nawaz Wah",
+"Kanasra Minor"
+],
+[
+"Sukkur",
+"Rohri Canal"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Sanghi Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Sanghi Distry",
+"Khuda Bux Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Sanghi Distry",
+"Dehngo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Sanghi Distry",
+"Pad Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Sanghi Distry",
+"New Link Sanghi"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Sanghi Distry",
+"Punhwari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Chibhar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Bhogri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Kharik Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Nauabad Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mahrabpur Branch",
+"Nauabad Minor",
+"Saeed Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Amurji Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Amurji Branch",
+"Dholu Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Amurji Branch",
+"James Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Amurji Branch",
+"James Distry",
+"Nawabshah Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Amurji Branch",
+"James Distry",
+"Nawabshah Distry",
+"Mangsi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Amurji Branch",
+"James Distry",
+"Labjiwai Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Amurji Branch",
+"Abdul Hussain Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Amurji Branch",
+"New Daur Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Chanbabu Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Chanbabu Distry",
+"Jhimal Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Chanbabu Distry",
+"Nawaz Dahri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Chanbabu Distry",
+"Panjochan Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Chudiko Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Chudiko Distry",
+"Jam Laghari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Dago Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Daro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Dhoronaro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Kandi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Kandi Minor",
+"Sardarabad Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gajrah Branch",
+"Khiyaroon Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Chanbandani Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Channa Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Channa Distry",
+"Shahpur Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Channa Distry",
+"Shahpur Distry",
+"Brhon Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Channa Distry",
+"Charmro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Channa Distry",
+"Gabri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Channa Distry",
+"Obichan Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Channa Distry",
+"Runo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Gupchani Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Jam Sahib Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Setharki Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Setharki Distry",
+"Khararo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Bhith Maro Pipe II Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Bhitmorro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Bhitmorro Minor",
+"Dewanabad Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Dhoji Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Dhoji Minor",
+"Suhilo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Dhoro Khoojan Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Dhoro Khoojan Minor",
+"Akodi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Mian Jhar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Shah Hussain Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Shinar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Nusrat Branch",
+"Visro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Chanari Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Chanari Distry",
+"Sher Khan Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Jalbani Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Tetri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Chiho Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Dakhi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Chaheen Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Khipro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Left Jari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"New Kot Lalo Minor Ex Nusrat Canal"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nusrat Branch",
+"Right Jari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Darbello Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Mithiani Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Mithiani Distry",
+"Let Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Mithiani Distry",
+"Abji Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Mithiani Distry",
+"Dalipota Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Mithiani Distry",
+"New Keti Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Mithiani Distry",
+"Thatt Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Detha Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Larik Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Manjuth Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Old Keti Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sehra Branch",
+"Salehpur Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Dad Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Dad Branch",
+"Daulat pur Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Dad Branch",
+"Lundki Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Dad Branch",
+"Lundki Distry",
+"Gachero Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Dad Branch",
+"Daris Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Dad Branch",
+"Mubejani Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Dad Branch",
+"Noor Pur Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Siyal Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Siyal Distry",
+"Bakhri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Siyal Distry",
+"Gul Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Siyal Distry",
+"Gul Minor",
+"Lundo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Siyal Distry",
+"Jatoi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Siyal Distry",
+"Khushak Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Siyal Distry",
+"Mahesar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Siyal Distry",
+"Moria Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Dewan Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Gadeji Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Khanwahan Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Link Channel Mehrab Wah (Sahita Mino"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naulakha Branch",
+"Sial Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Thul Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Thul Branch",
+"Mal Wal Distry - Hotipota Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Thul Branch",
+"Mal Wal Distry - Hotipota Minor",
+"Jado Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Thul Branch",
+"Mal Wal Distry - Hotipota Minor",
+"Kazi Ahmed Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Thul Branch",
+"Mal Wal Distry - Hotipota Minor",
+"Mir Rukan Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Thul Branch",
+"Kahkat Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Thul Branch",
+"Talhi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Ali Bahar Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Ali Bahar Branch",
+"Khuteero Disrty"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Ali Bahar Branch",
+"Odhiano Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Ali Bahar Branch",
+"Lundo Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Ali Bahar Branch",
+"Sarhari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Berani Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Berani Distry",
+"Sonahari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Berani Distry",
+"Bhadur Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Berani Distry",
+"Moriani Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Shadad Pur Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Nindhra Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Dharha Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Burira Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Bhobhar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jam Branch",
+"Qubo Yagan Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Mashaikhoti Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Mashaikhoti Distry",
+"Noori Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Mashaikhoti Distry",
+"Raj Pari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Mashaikhoti Distry",
+"Kehi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Mashaikhoti Distry",
+"Mel Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Mashaikhoti Distry",
+"New Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Mashaikhoti Distry",
+"Jam Jani Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Gugharo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Pai Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Hurbari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tando Adam Branch",
+"Sutiari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hyderabad Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hyderabad Branch",
+"Rahuki Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hyderabad Branch",
+"Said khan Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hyderabad Branch",
+"Said khan Distry",
+"Hatri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hyderabad Branch",
+"Jam Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hyderabad Branch",
+"Miano Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hyderabad Branch",
+"Husri Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hyderabad Branch",
+"Pano Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch",
+"Saidabad Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch",
+"Tarah Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch",
+"Tarah Distry",
+"Chhar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch",
+"Tarah Distry",
+"Shaikhani Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch",
+"Tarah Distry",
+"Dabhari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch",
+"Tarah Distry",
+"Rano Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch",
+"Fatehpur Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch",
+"Manahi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hala Branch",
+"Dethki Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Jarkas Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Jarkas Distry",
+"Bangar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Khoski Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Khoski Distry",
+"Pharho Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Khoski Distry",
+"Khairpur Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Khoski Distry",
+"Bago Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Khoski Distry",
+"Ailpur Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Aliabad Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Wagherji Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Tando Ghulam Ali Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Tando Ghulam Ali Distry",
+"Bhuro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Nagnah Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Bulghi Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Tando Soomro-I Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Tando Soomro-II Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Gharib Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Bassran2 Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Chango Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Kamaro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Sorhadi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Bassran1 Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Gharo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Amerlo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Pir Sakhi II Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Chuch Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Pir Sakhi I Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Chang Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Bijar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Landhi Minor II"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Landhi Minor-I"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Shaikh Moosa Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Tando Allahyar-I Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Tando Allahyar-II Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Naseer Branch",
+"Sangi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sarfraz Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sarfraz Branch",
+"Chakar Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sarfraz Branch",
+"Chakar Distry",
+"Chamber Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sarfraz Branch",
+"Chakar Distry",
+"Merankhori Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sarfraz Branch",
+"Zour Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sarfraz Branch",
+"Khesano Minor-II"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Almani Branch"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Almani Branch",
+"Soomerki Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Almani Branch",
+"Soomerki Distry",
+"Shaikh Bhirkio Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Godhu Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Godhu Distry",
+"Haji Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Godhu Distry",
+"Langhirji Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Bhiria Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Bhiria Distry",
+"Khahi Qasim Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Budika Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Budika Distry",
+"Kandhar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Budika Distry",
+"Dali Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Budika Distry",
+"Sarhal Minor 2"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jaskani Distry I"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jaskani Distry I",
+"Jaskani Minor II"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jaskani Distry I",
+"Manglo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nather Detha Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nather Detha Distry",
+"New Link Channel"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Phull Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jamal Shah Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Khadhar Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Khadhar Distry",
+"Nakur Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Khadhar Distry",
+"Jam Dahri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Khadhar Distry",
+"Lakhmir Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Rain Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Rain Distry",
+"Sakrand Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Rain Distry",
+"Sakrand Distry",
+"Forest Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Rain Distry",
+"Sakrand Distry",
+"Mangio Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Rain Distry",
+"Sakrand Distry",
+"Framabad Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Rain Distry",
+"Chanesar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Rain Distry",
+"Rahib Shah Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sujawal Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sujawal Distry",
+"Bhambo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nakur Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Nakur Distry",
+"Nakur Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Bhumphar Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Bhumphar Distry",
+"Hadeki Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Bhumphar Distry",
+"Dasuri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Bhumphar Distry",
+"Thano Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Suhi Kandar Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Matiari Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Kunner-1 Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Kunner-1 Distry",
+"Khokhar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Seri Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Seri Distry",
+"Fazal Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Ghotano-I Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Ghotano-I Distry",
+"Kesar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Ghotano-I Distry",
+"Bilori Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Muhammad Khan Distry"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Muhammad Khan Distry",
+"Nizamani Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Ghotana Distry II"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Kur Kaim Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Kotri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Kandiaro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Dhodha Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Soondhan Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hingorja Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Hingorja Minor",
+"Samaj Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Gadali Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Attar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Attar Minor",
+"Satpuri Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Batho Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Bilawal Zardari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Daledar Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jan Muhammad Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Khairshah Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Manaharo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Pabjo Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"San Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Shahbaz Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Waryam Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Zardari Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Kumb Lima Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Shahpur Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Sultanpur Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Odero Lal Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Kubdaro Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Khebrani Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Dhando Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Lakhisir Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Maldasi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Jamali Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Zair Pir Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Barandi Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Palejani Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mulla Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Kunhar II Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Mati Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Shah Latif Minor"
+],
+[
+"Sukkur",
+"Rohri Canal",
+"Tajpur Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Lalan Distry"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Lalan Distry",
+"Langah Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Lalan Distry",
+"Mahesar Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Lalan Distry",
+"Mahesar Minor",
+"Chandia Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abad Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Ahmedpur Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Allahdad Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Babarloi Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Babarloi Minor",
+"Palh Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Bhatti  Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Bodli Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Dinal Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Dinal Minor",
+"Ally Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Fareedabad Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Hamarji Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Hyder Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Khabar Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Khabar Minor",
+"Rangal Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Kingri Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"New piryaloi Left Channel"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"New piryaloi Left Channel",
+"Piryaloi Sub Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Old Jamsher Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Old Jamsher Minor",
+"New Jamsher Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Old Piryaloi Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Phulwahan Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Qupri Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Rahuja Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Salar Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Toori Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Ullrah Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Garkino Wah"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Garkino Wah",
+"Kharal Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Garkino Wah",
+"Mohini Dero Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Garkino Wah",
+"Teekno Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Garkino Wah",
+"Teekno Minor",
+"Mirak Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Mehrab Wah"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Mehrab Wah",
+"Sobhodero Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Mehrab Wah",
+"Taj Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Mehrab Wah",
+"Machar Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"New Razidero Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Belhari Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Geru Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Imam Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Mehtani Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Old Razidero Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Setharja Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Nahar Wah",
+"Setharja Minor",
+"Mud Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Hamayun Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Kamal Dero Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Gangar Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Kaleri Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Lakha Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Khuhra Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Khuhra Minor",
+"Thatti Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Ranipur Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Ranipur Minor",
+"Miani Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Draza Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Ghulam Ali Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Saidi Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Abbul Wah",
+"Sarohi  Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Wah"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Wah",
+"Danwara Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Wah",
+"Danwara Minor",
+"Nazar Ali Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Wah",
+"Jeial Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Wah",
+"Mangi Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Wah",
+"Pir Maghyo Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Wah",
+"Pir Maghyo Minor",
+"Phulpota Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Wah",
+"Ujjan Minor"
+],
+[
+"Sukkur",
+"Khairpur Feeder West",
+"Faiz Wah",
+"Ujjan Minor",
+"Ammun Minor"
+],
+[
+"Sukkur",
+"North West Canal"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Dhori Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Noor Pur Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Noor Pur Distry",
+"Chowki Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Noor Pur Distry",
+"Eidan Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Noor Pur Distry",
+"Imdad Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Noor Pur Distry",
+"Dhingano Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Patuja Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Qubo Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Qubo Distry",
+"Shah Beg Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Gandakha Minor Left New"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Gandakha Minor Left old"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Gandakha Minor Right"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Rabi Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Saifullah Magsi Branch",
+"Shahan Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Salar Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Salar Distry",
+"Kilch Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Salar Distry",
+"Kilch Distry",
+"Saleh Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Salar Distry",
+"Howani Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Salar Distry",
+"Muhammad Pur Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Gokalpur Minor New"
+],
+[
+"Sukkur",
+"North West Canal",
+"Khirther Branch",
+"Gokalpur Minor Old"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Jalbani Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Jalbani Distry",
+"Chandia Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Kohri Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Kohri Distry",
+"Raj Wah Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Qadir Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Qadir Distry",
+"Markhiani Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Bado Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Boosan Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Ghangro Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Kur Khairo Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Mungar Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Ratodero Branch",
+"Waggan Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Gul Shah Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Gul Shah Distry",
+"Laghari Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Gul Shah Distry",
+"Laghari Distry",
+"Kur Shah Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Gul Shah Distry",
+"Laghari Distry",
+"Sanjer Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Gul Shah Distry",
+"Ding Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Gul Shah Distry",
+"Maqsoodo Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Gul Shah Distry",
+"Muhammad Ali Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Kur Biro Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Sijawal Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Sijawal Distry",
+"Arzi Bhutto Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Sijawal Distry",
+"Changa Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Sijawal Distry",
+"Sukkur Wah"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Sunharo Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Tanwari Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Tanwari Distry",
+"Kalhora Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Warisdino Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Bhutta Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Fateh Pur Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Shahdad Kot Branch",
+"Mangat Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Chhori Branch"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Chhori Branch",
+"Chhori Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Chhori Branch",
+"Gopang Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Dhkhan Branch"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Dhkhan Branch",
+"Bakhsho Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Dhkhan Branch",
+"Faiz Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Dhkhan Branch",
+"Taib Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Akil Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Ali Sher Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Ghahaja Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Ghahaja Distry",
+"Kalhora Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Kanwar Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Nasir Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Nasir Distry",
+"Hamid Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Nasir Distry",
+"Mirpur Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Nawab Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Nawab Distry",
+"Garhi Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Nazar Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Panwharo Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Punna Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Punna Distry",
+"Tunia Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Tarai Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Thul Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Thul Distry",
+"Muhabbat Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Unar Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Unar Distry",
+"Zanghaja Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Wasand Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Allah Bakhash Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Bhanger Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Chandia Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Juneja Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Kado Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Kamal Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Kur Dato Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"M Bhutto Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Murad Ali Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Palejo Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Pir Bakhash Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Qaim Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Sadhayo Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Shah Ali Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Sulaiman Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Supra Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Warah Branch",
+"Tharo Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Masti Khan Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Mastoi Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Nim Distry"
+],
+[
+"Sukkur",
+"North West Canal",
+"Banbihar Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Bhutta Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Forest Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Kehar Minor"
+],
+[
+"Sukkur",
+"North West Canal",
+"Garang Wah"
+],
+[
+"Sukkur",
+"North West Canal",
+"Menhal Wah"
+],
+[
+"Sukkur",
+"Rice Canal"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dhamrao Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dhamrao Branch",
+"Ganjrot Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dhamrao Branch",
+"Mado Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dhamrao Branch",
+"Mado Distry",
+"Said pur Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dhamrao Branch",
+"Mado Distry",
+"Bisharat Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dhamrao Branch",
+"Vicholo Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dhamrao Branch",
+"Kando Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dhamrao Branch",
+"Lal Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ganhwer Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ganhwer Branch",
+"Dauro Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ganhwer Branch",
+"Gangu Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ganhwer Branch",
+"Takhat Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Chillo Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Chillo Branch",
+"Sanhro Chillo Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Combined Channel"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Combined Channel",
+"Kur Hashim Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Combined Channel",
+"Kur Hashim Distry",
+"Lundi Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Combined Channel",
+"Mir Wah"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Koor Dato Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Nasir Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Nasir Branch",
+"Wagan Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Nasir Branch",
+"Acha Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Nasir Branch",
+"Kur Rato Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Nasir Branch",
+"Kur Rato Minor",
+"Sardar Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Noor Wah Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Noor Wah Branch",
+"Hasla Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Noor Wah Branch",
+"Kalar Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Noor Wah Branch",
+"Phatuhal Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Noor Wah Branch",
+"Noor Muhammad Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Noor Wah Branch",
+"Noor Muhammad Minor",
+"Kundho Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Garhi Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Kur Matal Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Abri Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Doubo Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Garhi Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Ghar Branch",
+"Raj Wah"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Kakole Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Kakole Branch",
+"Qaim Shah Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Kudan Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Raj Wah Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Raj Wah Branch",
+"Gunero Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Raj Wah Branch",
+"Langhano Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Abad Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Abad Distry",
+"Balidai Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Gul Muhammad Wah Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Kolachi Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Masaher Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Masaher Distry",
+"Mangwani Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Nara Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Nara Distry",
+"Khuda Wah Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Nara Distry",
+"Kalro Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Nara Distry",
+"Pejaho Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Saleh Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mehar Branch",
+"Betto Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Radhan Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Seehar Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Shah Hamir Branch"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Shah Hamir Branch",
+"Chandia Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Shah Hamir Branch",
+"Chatho Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Abro Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Abro Distry",
+"Jaro Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Abro Distry",
+"Lahori Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Abro Distry",
+"Nazar Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Arther Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Hira Wah Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Hira Wah Distry",
+"Kanga Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Mir Wah Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Saidu Distry"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dara Gaad Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Dodai Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Jadam Kalhoro Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Kania Minor"
+],
+[
+"Sukkur",
+"Rice Canal",
+"Shahnawaz Minor"
+],
+[
+"Sukkur",
+"Dadu Canal"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Bego Dero Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Darra Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Kakar Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Lakha Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Chhini Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Chinjani Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Khambhar Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Khan Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Mir Muhammad Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Nonari Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Pahore Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Patoro Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Phulji Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Qomi Charo Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Sukhpur Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Thariri Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Vaiji Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Johi Branch",
+"Wasai Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Daim Branch"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Daim Branch",
+"Dall Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Daim Branch",
+"Dall Distry",
+"Aktar Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Daim Branch",
+"Bhan Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Baqarani Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Dokri Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Dokri Distry",
+"Khairwah Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Dokri Distry",
+"Buth Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Dokri Distry",
+"Sonahri Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Gilles Pie Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Jatoi Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Jatoi Distry",
+"Dhadhra Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Jatoi Distry",
+"Nabi Bux Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Moen Jo Daro Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Moen Jo Daro Distry",
+"Shah bag Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Phaka Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Phaka Distry",
+"Khudabad Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Phaka Distry",
+"Bakhrani Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Phaka Distry",
+"Pipri Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Piaro Goth Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Piaro Goth Distry",
+"Pai Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Piaro Goth Distry",
+"Rahuja Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Pir Gunio Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Pir Gunio Distry",
+"Baghban Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Bhambha Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Bhambha Distry",
+"Arazi Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Bhambha Distry",
+"Bagh Yousaf Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Bhambha Distry",
+"Sultanpur Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Bhambha Distry",
+"Talti Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Bhambha Distry",
+"Tando Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Agani Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Almani Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Arija Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Bakhodero Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Dooka Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Fatih Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Ghangro Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Hassan Wahan Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Hazaro Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Jakhara Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Kania Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Karani Distry"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Karani Distry",
+"Fateh Pur Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Karani Distry",
+"Veehar Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Karani Distry",
+"Gaji Dero Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Larkana Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Larkana Minor",
+"Dandano Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Maso Hub Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Mohatta Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Moosa Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Nao Goth Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"New Grong Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Nusrat Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Old Grong Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Palija Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Pathan Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Phul Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Phulpota Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Pirsher Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Qabulo Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Qutub Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Samtia Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Sandilo Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Seri Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Shah Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Shah Minor",
+"Sadudero Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Tatri Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Tatri Minor",
+"Bhale Dino Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Thinda Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Vakro Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Wadha Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Wadha Minor",
+"Lashari Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Wadha Rabi Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Dogar Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Jagir Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Jagir Minor",
+"Landhi Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Khariro Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Nagia Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Nari Left Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Pat Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Rabi Lakhiar Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Rukkan Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Sita Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Sita Minor",
+"Dhoro Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Upper Farm Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Waiting Channal"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Billawalpur Rabi Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Dubi Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Lower Farm Minor"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Lower Noor Wah"
+],
+[
+"Sukkur",
+"Dadu Canal",
+"Upper Noor Wah"
+],
+[
+"Kotri"
+],
+[
+"Kotri",
+"Akram Wah"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Bulri Distry"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Bulri Distry",
+"Dhat Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Bulri Distry",
+"Hassan Ali Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Bulri Distry",
+"Khiryani Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Bulri Distry",
+"Shorki Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Dandi Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Dandi Minor",
+"Jamari Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Dodo Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Gaja Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Jamerki Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Gaja Branch",
+"Kumb Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Kazia Branch"
+],
+[
+"Kotri",
+"Akram Wah",
+"Kazia Branch",
+"Guraho Distry"
+],
+[
+"Kotri",
+"Akram Wah",
+"Kazia Branch",
+"Ganj Bahar Branch"
+],
+[
+"Kotri",
+"Akram Wah",
+"Kazia Branch",
+"Kamaro Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Kazia Branch",
+"Noor Wah"
+],
+[
+"Kotri",
+"Akram Wah",
+"Suni Guni Branch"
+],
+[
+"Kotri",
+"Akram Wah",
+"Suni Guni Branch",
+"Raj Wah Kadhan Distry"
+],
+[
+"Kotri",
+"Akram Wah",
+"Suni Guni Branch",
+"Raj Wah Kadhan Distry",
+"More Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Suni Guni Branch",
+"Sher Wah Small"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large",
+"Bahadur Wah"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large",
+"Bahadur Wah",
+"Berro Weran Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large",
+"Bahadur Wah",
+"Defence Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large",
+"Bahadur Wah",
+"Khoski Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large",
+"Bahadur Wah",
+"Kumbharo Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large",
+"Bahadur Wah",
+"Padher Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large",
+"Shadi Wah Small"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large",
+"C Point Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Shadi Wah Large",
+"Dubni Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Ghar Kathan Distry"
+],
+[
+"Kotri",
+"Akram Wah",
+"Ali Wah Large"
+],
+[
+"Kotri",
+"Akram Wah",
+"Ali Wah Large",
+"Adu Wah"
+],
+[
+"Kotri",
+"Akram Wah",
+"Ali Wah Large",
+"Sher Wah Large"
+],
+[
+"Kotri",
+"Akram Wah",
+"Mithna Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Saeeda Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Vehnai Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Karo Ali Bahar"
+],
+[
+"Kotri",
+"Akram Wah",
+"Wangi Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Hadachar Minor"
+],
+[
+"Kotri",
+"Akram Wah",
+"Hamira Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Tikhar Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Song Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Dhadko Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Baghar Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Chandan Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Khair Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Khair Wah",
+"Khokher Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Mulchand Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Noor Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Meerapur Branch",
+"Wasing Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Gunj Bahar Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Gunj Bahar Branch",
+"Jaffar Wah Ex Gunj Bahar Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Gunj Bahar Branch",
+"Joya Wah Ex Gunj Bahar"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Gunj Bahar Branch",
+"Fateh Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Gunj Bahar Branch",
+"Ghari Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Gunj Bahar Branch",
+"Channdan Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Gunj Bahar Branch",
+"Channdan Wah",
+"Baghar Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Gunj Bahar Branch",
+"Chor Wah Ex Gunj Bahar"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Sattah Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Sattah Branch",
+"Qadrio Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Sattah Branch",
+"Pakhar Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Sattah Branch",
+"Khadi Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Sattah Branch",
+"Raj Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Sattah Branch",
+"Raj Wah",
+"Dathria Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Gungri Large Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Gungri Large Branch",
+"Rehro Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Gungri Large Branch",
+"Rehro Distry",
+"Qaizi Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Gungri Large Branch",
+"Karatar Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Machki Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Machki Branch",
+"Rajin Shah Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Machki Branch",
+"Khanto Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Machki Branch",
+"Khanto Distry",
+"Bhoor Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Mirzo Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Ghar Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Matala Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Naseer Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Gotaro Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Gotaro Distry",
+"Qazi Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Gungri Small Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Chahatto Large Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Chahatto Large Distry",
+"Geri Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Chahatto Large Distry",
+"Kengher Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Chahatto Large Distry",
+"Khizer Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Chahatto Small Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Monarki Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Paban Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Ratool Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Ladhako Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Mir Wah Left Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Bussano Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Mir Wah Right Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Kheeral Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Daro Branch",
+"Mahamooda Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Malia Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Malia Branch",
+"Shah Kapoor Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Mir Khana Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Gadap Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Gadap Branch",
+"Karoon Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Sahibani Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Begunah Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Raharia Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Mullan  Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Sherkhana Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Tango Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Jati Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Amerji Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Ghari Distry Ex Pinyari Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Karimpur Minor Ex Pinyari"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Tambo Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Raj Wah Ex Pinyari Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Walishah Ex Pinyari"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Mehmmuda Wah Ex Pinyari Branch"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Mehmmuda Wah Ex Pinyari Branch",
+"Sonahri Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Mehmmuda Wah Ex Pinyari Branch",
+"BC Baghar Ex Muhammada Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Mehmmuda Wah Ex Pinyari Branch",
+"Old Gunj Bahar Ex Mahammuda Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Shaikha Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Shore Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Shore Wah",
+"Hajia Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Shore Wah",
+"Hajia Wah",
+"Khalsa Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Shore Wah",
+"Saeeda Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Shore Wah",
+"Chotta Pinyari Distry"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Shore Wah",
+"Dadu Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Shore Wah",
+"Gul Bahar Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Pinyari Branch",
+"Shore Wah",
+"Dars Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Hiran Distry 1"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Hiran Distry 1",
+"Hiran Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Escape"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Malook Shah Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Malook Shah Minor",
+"Hiran Distry 2"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Shah Bukhari Minor Ex PFL"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Naseer Minor"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Mulchand Wah Ex PFL"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Shah Wah Ex. PFL"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Khan Pur Wah Ex PFL"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Raj Wah Ex PFL"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Raj Wah Ex PFL",
+"Laiqpur Wah Ex Raj Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Baragazo Wah Ex PFL"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Baragazo Wah Ex PFL",
+"Chowgazo Ex Baragazo"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Baragazo Wah Ex PFL",
+"Ali Bahar Ex Baragazo"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Baragazo Wah Ex PFL",
+"Liaq Pur Ex Baragazo"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Ali Bahar Ex PFL"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Ali Bahar Ex PFL",
+"Laiq Pur Ex Ali Bahar Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Ali Bahar Ex PFL",
+"Old Gunj Bahar Wah Ex Ali Bhar Wah"
+],
+[
+"Kotri",
+"Old Phulleli Canal",
+"Pinyari Feeder Lower",
+"Bano Minor"
+],
+[
+"Kotri",
+"Phuleli Canal"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Imam Wah (Jagir)"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Imam Wah (Jagir)",
+"Doderi Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Imam Wah (Jagir)",
+"Jarki Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Imam Wah (Jagir)",
+"Macheri Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Matli Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Matli Branch",
+"Matli Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Matli Branch",
+"Matli Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Murad Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Murad Wah",
+"Murad Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Murad Wah",
+"Murad Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Nasir Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Nasir Branch",
+"Ahsan Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Nasir Branch",
+"Lundo Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Nasir Branch",
+"Nasir Minor (Ex-Nasir Br.)"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Sultani Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Sultani Branch",
+"Bhoro Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Sultani Branch",
+"Khurani Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Sultani Branch",
+"Manahki Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Sultani Branch",
+"Sheikhani Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Sultani Branch",
+"Dadha Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Sultani Branch",
+"Nasir Minor Ex Sultani Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Mir Wah Talhar"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Mir Wah Talhar",
+"Morejhar Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Mir Wah Talhar",
+"Morejhar Branch",
+"Jakheji Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Mir Wah Talhar",
+"Morejhar Branch",
+"Bhaneri Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Mir Wah Talhar",
+"Qazia Old Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Mir Wah Talhar",
+"Qazia Old Distry",
+"Morhadi Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Hassan Ali Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Hassan Ali Branch",
+"Sher Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Hassan Ali Branch",
+"Sher Wah",
+"Bahadur Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Hassan Ali Branch",
+"Sher Wah",
+"Khirsary Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Hassan Ali Branch",
+"Panjtana"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Hassan Ali Branch",
+"Kander Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Hassan Ali Branch",
+"Khor Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Hassan Ali Branch",
+"Manik Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Hassan Ali Branch",
+"Saeeda Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Dubi Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Dubi Branch",
+"Sorhadi Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Dubi Branch",
+"Sorhadi Branch",
+"Akri Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Dubi Branch",
+"Dadharko Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Jhol Branch"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Jhol Branch",
+"Ahmed Rajo Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Jhol Branch",
+"Girari Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Jhol Branch",
+"Peer Kandero Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Kario Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Jam Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Raj Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Mari Wasayo Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Nookarji Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Chakri Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Golarchi Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Golarchi Distry",
+"Golarchi Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Guni Branch",
+"Shah Bukhari Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Ali Bahar Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Ali Bahar Wah",
+"Panjtana Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Bahawali Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Dokia Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Imam Wah (Janobi)"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Mehra Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Mubarak Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Shah Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Channry Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Channry Distry",
+"Hafiza Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Dando Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Dando Distry",
+"Jamsher Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Jamali Distry"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Manik Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Manik Wah",
+"Domhar Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Jagsi Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Khanoth Minor"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Pandhi Wah"
+],
+[
+"Kotri",
+"Phuleli Canal",
+"Pandhi Wah",
+"Abri Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Upper"
+],
+[
+"Kotri",
+"K.B.Feeder Upper",
+"Jherruck Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Upper",
+"Jherruck Distry",
+"Sapa Wah"
+],
+[
+"Kotri",
+"K.B.Feeder Upper",
+"Tando Hafiz Shah Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Upper",
+"Link Canal"
+],
+[
+"Kotri",
+"K.B.Feeder Upper",
+"Link Canal",
+"Sonda Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Upper",
+"Link Canal",
+"Sonda Distry",
+"Haji Wah"
+],
+[
+"Kotri",
+"K.B.Feeder Upper",
+"Link Canal",
+"Sonda Distry",
+"Ali Bahar Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Ban Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Ghora Bari Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Indo Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Indo Distry",
+"Syan Hyderi Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Indo Distry",
+"Darsi Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Khanani Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Malirari Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Palki Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Sanwal pur Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Gumbale Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Kotri Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Larik Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Hajamro Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Garho Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Jararket Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Jhalue Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Khatho Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Odero Lal Branch",
+"Juho Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Raj Wah Ex Sakro Branch"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Raj Wah Ex Sakro Branch",
+"Ladhia Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Raj Wah Ex Sakro Branch",
+"Ladhia Distry",
+"Sakro Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Raj Wah Ex Sakro Branch",
+"Malka Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Buhara Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Buhara Distry",
+"Pir Pathai Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Ghar Buharki Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Wahro Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Jhore Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Takani Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Takani Distry",
+"Nang Wah"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Dhoro Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Gharghagi Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Karam Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Karam Distry",
+"Otharki Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Karam Distry",
+"Bhogra Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Ghulamullah Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Ghulamullah Distry",
+"Raj Wah Ex Ghulamullah Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Ghulamullah Distry",
+"Barosri I Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Ghulamullah Distry",
+"Kanheki Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Ghulamullah Distry",
+"Barosri II Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Gulel Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Masoodi Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Kund Baghar Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Darki Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Rathorki Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Nahiki Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Kharo Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Kharo Distry",
+"Molipota Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Sakro Branch",
+"Kharo Distry",
+"Dhondi Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Nari Chach Lower"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Nari Chach Lower",
+"Tarki Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Nari Chach Lower",
+"Tarki Distry",
+"Turabi Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Nari Chach Lower",
+"K.B.Small"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Nari Chach Lower",
+"K.B.Large"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Nari Chach Lower",
+"Kaheki Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Nari Chach Lower",
+"Markhan Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Khari Seer Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Khari Seer Distry",
+"Palijani Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Gungki Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Shorki Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Halat Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Samki Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Samki Distry",
+"Jam Wah"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Babra Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Bhanero Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Sheikhani Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Jam Branch",
+"Halki Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Dumani Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Dumani Distry",
+"Ghariko Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Inam Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Inam Distry",
+"Ghar Mahro Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Link"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Link",
+"Khanti Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Link",
+"Naseer Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Baghar Escape"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Puricha Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Hala Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Bao Puran Das Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Bijora Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Khatian Right Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Khatian Left Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Thatta Distry"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Thatta Distry",
+"Ghar Machi Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Thatta Distry",
+"Ghar Machi Minor",
+"Machi Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Thatta Distry",
+"Ghar Massan Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Thatta Distry",
+"Allah Khai Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Thatta Distry",
+"Nari Chach Upper"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Thatta Distry",
+"Sada Bahar Minor"
+],
+[
+"Kotri",
+"K.B.Feeder Lower",
+"Abad Minor"
+]
+]
+}

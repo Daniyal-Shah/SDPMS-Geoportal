@@ -43,6 +43,15 @@ export const ROAD_CONDITION_COLOR = {
 
 const L = (id, name, geom, icon, extra = {}) => ({ id, name, geom, icon, ...extra });
 
+/**
+ * Facet = a way to switch sub-sets of a layer on and off (like the Irrigation
+ * Department portal's layer menu). One field gives a flat checklist; several
+ * fields give a tree, e.g. Barrage > Canal system > Canal.
+ */
+const F = (fields, label) => ({ key: [].concat(fields).join(">"), fields: [].concat(fields), label });
+const F_SYSTEM_TREE = F(["barrage", "canalSystem", "name"], "Barrage & canal system");
+const F_SYSTEM_TREE_SHORT = F(["barrage", "canalSystem"], "Barrage & canal system");
+
 export const DEPARTMENTS = [
   {
     id: "pnd",
@@ -245,17 +254,17 @@ export const DEPARTMENTS = [
     source: "Irrigation Department GIS file (Irrigation Land.kmz), imported 20 Dec 2026",
     description: "Real data from the Irrigation Department's GIS file: canals and channels, canal command areas, drains, flood bunds, regulators and structures, small dams, SCARP tubewells, drainage pumping stations and lakes.",
     layers: [
-      L("irr-canals", "Main & Branch Canals", "line", "Waves", { styleBy: "canalClass" }),
-      L("irr-channels", "Distributaries, Minors & Wahs", "line", "GitBranch", { styleBy: "canalClass" }),
-      L("irr-command", "Canal Command Areas (Deh)", "polygon", "LandPlot", { color: "#0ea5e9" }),
-      L("irr-drains", "Drains (LBOD, RBOD, SCARP)", "line", "Droplet", { color: "#92622f" }),
-      L("irr-bunds", "Flood Protection Bunds", "line", "Fence", { color: "#57534e" }),
-      L("irr-barrages", "Barrages", "point", "Dam"),
-      L("irr-regulators", "Regulators & Structures", "point", "SlidersHorizontal", { color: "#1d6fb8" }),
-      L("irr-dams", "Small Dams", "point", "Mountain", { color: "#0f766e" }),
-      L("irr-tubewells", "SCARP Tubewells", "point", "Droplets", { styleBy: "status", statusColors: { Operational: "#0ca30c", "Non-operational": "#d03b3b", Unknown: "#8b9590" } }),
-      L("irr-pumping", "Drainage Pumping Stations", "point", "Fan", { color: "#7c4a1e" }),
-      L("irr-lakes", "Lakes, Reservoirs & Dhands", "polygon", "Waves", { color: "#38bdf8" }),
+      L("irr-canals", "Main & Branch Canals", "line", "Waves", { styleBy: "canalClass", facets: [F_SYSTEM_TREE, F("canalClass", "Canal type")] }),
+      L("irr-channels", "Distributaries, Minors & Wahs", "line", "GitBranch", { styleBy: "canalClass", facets: [F_SYSTEM_TREE, F("canalClass", "Channel type")] }),
+      L("irr-command", "Canal Command Areas (Deh)", "polygon", "LandPlot", { color: "#0ea5e9", facets: [F(["commandArea", "name"], "Command area")] }),
+      L("irr-drains", "Drains (LBOD, RBOD, SCARP)", "line", "Droplet", { color: "#92622f", facets: [F(["drainSystem", "division"], "Drainage system & division"), F("drainClass", "Drain type")] }),
+      L("irr-bunds", "Flood Protection Bunds", "line", "Fence", { color: "#57534e", facets: [F(["bundGroup", "name"], "Bunds")] }),
+      L("irr-barrages", "Barrages", "point", "Dam", { facets: [F("name", "Barrage")] }),
+      L("irr-regulators", "Regulators & Structures", "point", "SlidersHorizontal", { color: "#1d6fb8", facets: [F("type", "Structure type"), F_SYSTEM_TREE_SHORT, F("network", "Network")] }),
+      L("irr-dams", "Small Dams", "point", "Mountain", { color: "#0f766e", facets: [F("damType", "Dam type"), F(["locatedAt", "name"], "Location")] }),
+      L("irr-tubewells", "SCARP Tubewells", "point", "Droplets", { styleBy: "status", statusColors: { Operational: "#0ca30c", "Non-operational": "#d03b3b", Unknown: "#8b9590" }, facets: [F("status", "Status"), F("division", "SCARP division"), F("waterQuality", "Water quality"), F("power", "Power source")] }),
+      L("irr-pumping", "Drainage Pumping Stations", "point", "Fan", { color: "#7c4a1e", facets: [F(["scheme", "name"], "Scheme")] }),
+      L("irr-lakes", "Lakes, Reservoirs & Dhands", "polygon", "Waves", { color: "#38bdf8", facets: [F(["type", "name"], "Water body")] }),
     ],
   },
   {

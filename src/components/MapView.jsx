@@ -1,4 +1,5 @@
 import { createElement, useEffect, useRef, useState } from "react";
+import { hiddenIds, isHidden } from "../lib/facets";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -64,7 +65,7 @@ export function styleIdsFor(layer) {
   return [`${layer.id}__f`, `${layer.id}__o`];
 }
 
-export default function MapView({ data, active, basemap, theme, focusDistrict, selection, nearbyKm, choropleth, extrude, heatmap, flyTo, onSelect }) {
+export default function MapView({ data, active, filters, basemap, theme, focusDistrict, selection, nearbyKm, choropleth, extrude, heatmap, flyTo, onSelect }) {
   const el = useRef(null);
   const mapRef = useRef(null);
   const added = useRef(new Map()); // layerId -> Promise
@@ -244,6 +245,12 @@ export default function MapView({ data, active, basemap, theme, focusDistrict, s
         const vis = active.has(id) ? "visible" : "none";
         let df = null;
         if (focusDistrict) df = L.geom === "line" ? ["in", focusDistrict, ["coalesce", ["get", "districts"], ""]] : ["==", ["get", "district"], focusDistrict];
+        // sub-layer filters (e.g. only Kotri barrage canals)
+        const hid = hiddenIds(data.layers[id].features, L, filters?.[id]);
+        if (hid.length) {
+          const ff = ["match", ["get", "id"], hid, false, true];
+          df = df ? ["all", df, ff] : ff;
+        }
         for (const sid of styleIdsFor(L)) {
           if (!map.getLayer(sid)) continue;
           map.setLayoutProperty(sid, "visibility", vis);
@@ -255,7 +262,7 @@ export default function MapView({ data, active, basemap, theme, focusDistrict, s
     });
     return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ready, active, focusDistrict]);
+  }, [ready, active, focusDistrict, filters]);
 
   // focus district: dim others + outline + fit
   useEffect(() => {
@@ -345,10 +352,11 @@ export default function MapView({ data, active, basemap, theme, focusDistrict, s
     const feats = [];
     for (const id of active) {
       if (LAYER_BY_ID[id].geom !== "point") continue;
-      for (const f of data.layers[id].features) if (!focusDistrict || f.properties.district === focusDistrict) feats.push(f);
+      const L = LAYER_BY_ID[id];
+      for (const f of data.layers[id].features) if ((!focusDistrict || f.properties.district === focusDistrict) && !isHidden(f.properties, L, filters?.[id])) feats.push(f);
     }
     map.getSource("heat").setData({ type: "FeatureCollection", features: feats });
-  }, [ready, heatmap, active, focusDistrict, data]);
+  }, [ready, heatmap, active, focusDistrict, data, filters]);
 
   // camera requests
   useEffect(() => {

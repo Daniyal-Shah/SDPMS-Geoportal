@@ -1,3 +1,4 @@
+import { hasActiveFilter, visibleFeatureCount } from "../lib/facets";
 import { useState } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { LAYER_BY_ID, DEPT_BY_ID, SCHEME_STATUS_COLOR, ROAD_CONDITION_COLOR, CANAL_CLASS_COLOR } from "../config/catalog";
@@ -13,7 +14,7 @@ export function fmtIndicator(ind, v) {
   return fmtInt(v);
 }
 
-export default function Legend({ data, active, choropleth }) {
+export default function Legend({ data, active, choropleth, filters = {} }) {
   const [min, setMin] = useState(false);
   const ids = [...active];
   if (!ids.length && !choropleth) return null;
@@ -49,7 +50,7 @@ export default function Legend({ data, active, choropleth }) {
                   {L.geom === "line" && <span className="lg-line" style={{ background: L.styleBy === "condition" ? "linear-gradient(90deg,#0ca30c,#eda100,#d03b3b)" : L.styleBy === "canalClass" ? "linear-gradient(90deg,#0b4a85,#63a6ee)" : L.color }} />}
                   {L.geom === "polygon" && <span className="lg-poly" style={{ background: L.color + "55", borderColor: L.color }} />}
                   <span className="nm" title={`${D.short}: ${L.name}`}>{L.name}</span>
-                  <span className="muted">{fmtInt(data.layers[id].features.length)}</span>
+                  <span className="muted">{hasActiveFilter(filters[id]) ? `${fmtInt(visibleFeatureCount(data.layers[id].features, LAYER_BY_ID[id], filters[id]))} of ${fmtInt(data.layers[id].features.length)}` : fmtInt(data.layers[id].features.length)}</span>
                 </div>
                 {L.styleBy === "status" && (
                   <div className="lg-sub">{Object.entries(L.statusColors || SCHEME_STATUS_COLOR).map(([s, c]) => <span key={s} className="status"><span className="dot" style={{ background: c }} />{s}</span>)}</div>

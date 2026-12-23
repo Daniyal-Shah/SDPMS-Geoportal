@@ -9,7 +9,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "generate:data": "node scripts/generate-demo-data.mjs",
-    "import:irrigation": "python3 scripts/import_irrigation_kmz.py \"data-sources/irrigation/Irrigation Land.kmz\""
+    "import:irrigation": "python3 scripts/import_irrigation_kmz.py \"data-sources/irrigation/Irrigation Land.kmz\" && python3 scripts/enrich_irrigation_hierarchy.py"
   },
   "dependencies": {
     "lucide-react": "^1.92.0",

@@ -10,9 +10,10 @@ import { DISTRICTS, DIVISIONS, DISTRICT_BY_ID } from "../data/districts";
 import { classBreaks, SEQ_BLUE, SEQ_ORANGE, searchFeatures } from "../lib/data";
 import { anchorOf } from "../lib/geo";
 import { fmtInt } from "../lib/format";
+import { hasActiveFilter, visibleFeatureCount } from "../lib/facets";
 
 export default function AtlasPage({ data, theme, atlas, setAtlas, openDistrictProfile }) {
-  const { active, focusDistrict, selected, flyTo } = atlas;
+  const { active, focusDistrict, selected, flyTo, filters = {} } = atlas;
   const [basemap, setBasemap] = useState(theme === "dark" ? "dark" : "light");
   const [indKey, setIndKey] = useState("");
   const [extrude, setExtrude] = useState(false);
@@ -53,15 +54,17 @@ export default function AtlasPage({ data, theme, atlas, setAtlas, openDistrictPr
     else selectFeature(r.id);
   };
 
-  const visibleCount = [...active].reduce((a, id) => a + (focusDistrict ? data.countsByLayerDistrict[id][focusDistrict] || 0 : data.layers[id].features.length), 0);
+  const visibleCount = [...active].reduce((a, id) => a + (hasActiveFilter(filters[id])
+    ? visibleFeatureCount(data.layers[id].features, LAYER_BY_ID[id], filters[id], focusDistrict)
+    : focusDistrict ? data.countsByLayerDistrict[id][focusDistrict] || 0 : data.layers[id].features.length), 0);
   const groups = [...new Set(data.indicatorList.map((i) => i.group))];
 
   return (
     <div className="atlas">
-      <LayerPanel data={data} active={active} setActive={setActive} focusDistrict={focusDistrict} collapsed={!panel} />
+      <LayerPanel data={data} active={active} setActive={setActive} focusDistrict={focusDistrict} collapsed={!panel} filters={filters} setFilters={(f) => patch({ filters: f })} />
       <div className="map-wrap">
         <MapView
-          data={data} active={active} basemap={basemap} theme={theme} focusDistrict={focusDistrict}
+          data={data} active={active} filters={filters} basemap={basemap} theme={theme} focusDistrict={focusDistrict}
           selection={selFeature} nearbyKm={selFeature ? nearbyKm : 0} choropleth={choropleth} extrude={extrude} heatmap={heatmap} flyTo={flyTo}
           onSelect={(s) => patch({ selected: s })}
         />
@@ -127,7 +130,7 @@ export default function AtlasPage({ data, theme, atlas, setAtlas, openDistrictPr
             </select>
           </div>
         </div>
-        <Legend data={data} active={active} choropleth={choropleth} />
+        <Legend data={data} active={active} choropleth={choropleth} filters={filters} />
         <div className="map-status">
           <span><b>{fmtInt(visibleCount)}</b> features</span>
           <span><b>{active.size}</b> layers</span>

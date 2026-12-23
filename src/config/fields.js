@@ -120,6 +120,12 @@ export const FIELDS = {
   network: { label: "Network" },
   commandArea: { label: "Command area group" },
   sourceFolder: { label: "Source (KMZ folder)" },
+  barrage: { label: "Fed by barrage" },
+  canalSystem: { label: "Canal system" },
+  systemBasis: { label: "Canal system found by", fmt: (v) => ({ name: "Name in department canal list", traced: "Traced along connected channels", nearest: "Nearest canal (check)", none: "Not traced" })[v] || v },
+  drainSystem: { label: "Drainage system" },
+  bundGroup: { label: "Bund group" },
+  scheme: { label: "Scheme" },
 };
 
 // Keys never shown in the generic attribute table.
